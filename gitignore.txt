@@ -1,0 +1,31 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large or machine-specific outputs (rebuild with the scripts)
+artifacts/
+*.npy
+models/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.gguf
+
+# Local data: the student pack is not ours to redistribute
+Applied_AI_Student_Pack/
+data_cache/
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets
+.env
+
+# keep your checked label sheet in git; the page dumps can be regenerated
+data_work/ner_pages/

@@ -1,0 +1,9 @@
+# CPU only. Install torch first (see RUN_LOCALLY.md); on macOS plain "pip install torch" is fine.
+bm25s==0.3.17
+PyStemmer==3.2.1
+pymupdf==2.3
+numpy==2.5.5
+sentence-transformers==6.3.0
+spacy==3.8.21
+# then: python -m spacy download en_core_web_sm   (model en_core_web_sm 3.8.0)
+streamlit==1.68.0

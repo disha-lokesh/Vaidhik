@@ -1,0 +1,215 @@
+{
+  "imports": [
+    {
+      "status": "new_version",
+      "sha256": "85a7a066098255c93001d678aeaf483f91d3080918363c03b78d40c3eeb8b386",
+      "document_id": "statute-contract-extract-source",
+      "version_id": "download-snapshot",
+      "path": "data/raw_pdfs/statute-contract_source_en.pdf",
+      "pages": 53
+    },
+    {
+      "status": "new_version",
+      "sha256": "6fb32e5ffe2581740345d948c1e362bfbb5018ca7958932cde8ca92436485b6c",
+      "document_id": "statute-arbitration-extract-source",
+      "version_id": "download-snapshot",
+      "path": "data/raw_pdfs/statute-arbitration_source_en.pdf",
+      "pages": 53
+    },
+    {
+      "status": "new_version",
+      "sha256": "570bb159bd1eb3452da545d922f24ccb012f4b8fef0ce45fe48798d929577cc6",
+      "document_id": "statute-limitation-extract-source",
+      "version_id": "download-snapshot",
+      "path": "data/raw_pdfs/statute-limitation_source_en.pdf",
+      "pages": 27
+    },
+    {
+      "status": "new_version",
+      "sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+      "document_id": "statute-contract-source-hi",
+      "version_id": "download-snapshot",
+      "path": "data/raw_pdfs/statute_contract_source_hi.pdf",
+      "pages": 41
+    },
+    {
+      "status": "duplicate_alias",
+      "sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+      "document_id": "statute-contract-source-hi",
+      "version_id": "download-snapshot",
+      "path": "data/raw_pdfs/statute_contract_source_hi_duplicate.pdf"
+    },
+    {
+      "status": "new_version",
+      "sha256": "a2bc77cfd4e5c3be719ea86ec0726ff6cb65573e87858bb446fe8f16fc464a8c",
+      "document_id": "controlled-ocr-en",
+      "version_id": "v1",
+      "path": "data/raw_pdfs/controlled_ocr_en_scan.pdf",
+      "pages": 1
+    },
+    {
+      "status": "new_version",
+      "sha256": "c8ac0ab2202ee0f960492f20ac7cb6dd220dd0379fddf25dd787ea351ec22721",
+      "document_id": "controlled-ocr-hi",
+      "version_id": "v1",
+      "path": "data/raw_pdfs/controlled_ocr_hi_scan.pdf",
+      "pages": 1
+    },
+    {
+      "status": "new_version",
+      "sha256": "4f852886b359fc814f75684e6dd1b0d14e95cfdb33e8ba0dc0ca67f26401b5ce",
+      "document_id": "matter-a-petition",
+      "version_id": "v1",
+      "path": "data/matters/matter-a/petition.pdf",
+      "pages": 1
+    },
+    {
+      "status": "new_version",
+      "sha256": "8a8354cf5f82b2c6b5f59548609221e725e9046acfb9c548b19836cb289c81f5",
+      "document_id": "matter-a-response",
+      "version_id": "v1",
+      "path": "data/matters/matter-a/response_v1.pdf",
+      "pages": 1
+    },
+    {
+      "status": "new_version",
+      "sha256": "abbce187b55a5c5d66c88e0bf093d7e254aa4043430eed3cb5c8ab897c598d5d",
+      "document_id": "matter-b-note",
+      "version_id": "v1",
+      "path": "data/matters/matter-b/private_note.pdf",
+      "pages": 1
+    },
+    {
+      "status": "new_version",
+      "sha256": "5825ce97c611bbc5ae1f2e00dbab80036f07b1e9662527d0accaf8f575346252",
+      "document_id": "matter-b-response",
+      "version_id": "v1",
+      "path": "data/matters/matter-b/response.pdf",
+      "pages": 1
+    },
+    {
+      "status": "new_version",
+      "sha256": "a4abdfb3a28f40dd441ed14263168b3a2fb56f39fe1cea1ce2ea2cf7f15fb9b6",
+      "document_id": "matter-a-response",
+      "version_id": "v2",
+      "path": "data/matters/matter-a/response_v2.pdf",
+      "pages": 1
+    }
+  ],
+  "pages": [
+    {
+      "path": "data/raw_pdfs/statute-contract_source_en.pdf",
+      "page": 31,
+      "sha256": "85a7a066098255c93001d678aeaf483f91d3080918363c03b78d40c3eeb8b386",
+      "visible_chars": 3715,
+      "devanagari_words": 0,
+      "malformed_hindi_rate": 0.0,
+      "bad_glyphs": 0,
+      "use_native": true,
+      "reasons": [],
+      "next_step": "use native text"
+    },
+    {
+      "path": "data/raw_pdfs/statute_contract_source_hi.pdf",
+      "page": 2,
+      "sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+      "visible_chars": 2294,
+      "devanagari_words": 591,
+      "malformed_hindi_rate": 0.1912,
+      "bad_glyphs": 0,
+      "use_native": false,
+      "reasons": [
+        "39 Hindi words start with a vowel sign and 74 viramas are split by a space (19.1% of 591 words): legacy font mapping"
+      ],
+      "next_step": "OCR required"
+    },
+    {
+      "path": "data/raw_pdfs/controlled_ocr_en_scan.pdf",
+      "page": 1,
+      "sha256": "a2bc77cfd4e5c3be719ea86ec0726ff6cb65573e87858bb446fe8f16fc464a8c",
+      "visible_chars": 0,
+      "devanagari_words": 0,
+      "malformed_hindi_rate": 0.0,
+      "bad_glyphs": 0,
+      "use_native": false,
+      "reasons": [
+        "only 0 visible characters: page is an image"
+      ],
+      "next_step": "OCR required"
+    },
+    {
+      "path": "data/raw_pdfs/controlled_ocr_hi_scan.pdf",
+      "page": 1,
+      "sha256": "c8ac0ab2202ee0f960492f20ac7cb6dd220dd0379fddf25dd787ea351ec22721",
+      "visible_chars": 0,
+      "devanagari_words": 0,
+      "malformed_hindi_rate": 0.0,
+      "bad_glyphs": 0,
+      "use_native": false,
+      "reasons": [
+        "only 0 visible characters: page is an image"
+      ],
+      "next_step": "OCR required"
+    },
+    {
+      "path": "data/matters/matter-a/petition.pdf",
+      "page": 1,
+      "sha256": "4f852886b359fc814f75684e6dd1b0d14e95cfdb33e8ba0dc0ca67f26401b5ce",
+      "visible_chars": 858,
+      "devanagari_words": 0,
+      "malformed_hindi_rate": 0.0,
+      "bad_glyphs": 0,
+      "use_native": true,
+      "reasons": [],
+      "next_step": "use native text"
+    },
+    {
+      "path": "data/matters/matter-a/response_v1.pdf",
+      "page": 1,
+      "sha256": "8a8354cf5f82b2c6b5f59548609221e725e9046acfb9c548b19836cb289c81f5",
+      "visible_chars": 730,
+      "devanagari_words": 0,
+      "malformed_hindi_rate": 0.0,
+      "bad_glyphs": 0,
+      "use_native": true,
+      "reasons": [],
+      "next_step": "use native text"
+    },
+    {
+      "path": "data/matters/matter-a/response_v2.pdf",
+      "page": 1,
+      "sha256": "a4abdfb3a28f40dd441ed14263168b3a2fb56f39fe1cea1ce2ea2cf7f15fb9b6",
+      "visible_chars": 824,
+      "devanagari_words": 0,
+      "malformed_hindi_rate": 0.0,
+      "bad_glyphs": 0,
+      "use_native": true,
+      "reasons": [],
+      "next_step": "use native text"
+    },
+    {
+      "path": "data/matters/matter-b/private_note.pdf",
+      "page": 1,
+      "sha256": "abbce187b55a5c5d66c88e0bf093d7e254aa4043430eed3cb5c8ab897c598d5d",
+      "visible_chars": 477,
+      "devanagari_words": 0,
+      "malformed_hindi_rate": 0.0,
+      "bad_glyphs": 0,
+      "use_native": true,
+      "reasons": [],
+      "next_step": "use native text"
+    },
+    {
+      "path": "data/matters/matter-b/response.pdf",
+      "page": 1,
+      "sha256": "5825ce97c611bbc5ae1f2e00dbab80036f07b1e9662527d0accaf8f575346252",
+      "visible_chars": 424,
+      "devanagari_words": 0,
+      "malformed_hindi_rate": 0.0,
+      "bad_glyphs": 0,
+      "use_native": true,
+      "reasons": [],
+      "next_step": "use native text"
+    }
+  ]
+}

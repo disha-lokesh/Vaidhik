@@ -1,0 +1,37 @@
+{
+  "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "seed": 13,
+  "lr": 1e-05,
+  "epochs": 1,
+  "preferred": "hard",
+  "one_change": "source of the irrelevant passages: hard or easy",
+  "pairs_total": 90,
+  "pairs_sha256": "75042d45cbb74452aecb6412f8e0244ed9c4f3dd88aed12cfb6e6e25a8abbd2d",
+  "provisional_labels": 0,
+  "validation": {
+    "questions": 4,
+    "families": 4,
+    "untrained": {
+      "mrr@5": 1.0,
+      "loss": 0.009
+    },
+    "hard": {
+      "mrr@5": 1.0,
+      "loss": 0.0087
+    },
+    "easy": {
+      "mrr@5": 1.0,
+      "loss": 0.0202
+    }
+  },
+  "checkpoints": {
+    "hard": {
+      "folder": "reranker_hard",
+      "weights_sha256": "84ec63a3f34a42f25d88a85663cb60aed48fe5f85b9cdcba8288bda376232433"
+    },
+    "easy": {
+      "folder": "reranker_easy",
+      "weights_sha256": "4f254a8670e617f308650948f136a1894bfbfd1ee351fe8ead7ebe5b8b5cb7cf"
+    }
+  }
+}

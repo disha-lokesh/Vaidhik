@@ -1,0 +1,133 @@
+/* One rule runs through the app: words copied from a document are set in the serif (.src),
+   and the app's own words are set in the sans. Red is kept for conflicts and failures. */
+:root {
+  --serif: "Source Serif", Charter, Georgia, "Kohinoor Devanagari", serif;
+  --muted: light-dark(#55625D, #9DABA5);
+  --rule: light-dark(#D3DBD7, #37423D);
+  --rule-strong: light-dark(#1A2320, #AEBBB5);
+  --panel: light-dark(#F2F5F3, #1E2623);
+  --accent: light-dark(#1F5A48, #7CC0A5);
+  --bad: light-dark(#A4242B, #F08B87);
+  --warn: light-dark(#805300, #E2B25C);
+  --good: light-dark(#1F6B45, #83CBA2);
+  /* interlocking hexagon bands, see-through so one tile suits light, dark and the green panel */
+  --lattice: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='324' height='187' viewBox='0 0 9 5.19615' preserveAspectRatio='none'%3E%3Cpath d='M-2 1.732L0 1.732M-1.5 -.866L-.5 0.866M-1.5 0.866L0.5 0.866M-1.5 2.598L1.5 2.598M-1.5 4.33L-.5 2.598M-1.5 4.33L-.5 6.062M-1.5 6.062L0.5 6.062M-1 0L0 -1.732M-1 5.196L0 3.464M-.5 -.866L1.5 -.866M-.5 2.598L0 3.464M-.5 4.33L1.5 4.33M0 1.732L1 0M0 1.732L0.5 2.598M0 3.464L2 3.464M0 6.928L1 5.196M0.5 -.866L1.5 0.866M0.5 2.598L1.5 0.866M0.5 4.33L1.5 6.062M1 6.928L1.5 6.062M1.5 -.866L2 -1.732M1.5 -.866L2.5 0.866M1.5 0.866L2.5 0.866M1.5 2.598L3 0M1.5 2.598L3 5.196M1.5 4.33L2 3.464M1.5 4.33L2.5 6.062M1.5 6.062L2.5 6.062M2 -1.732L3 0M2 1.732L3 3.464M2 1.732L3 1.732M2 6.928L3 5.196M2.5 -.866L3 -1.732M2.5 -.866L4.5 -.866M2.5 4.33L3 3.464M2.5 4.33L4.5 4.33M3 0L6 0M3 1.732L4 0M3 1.732L4 3.464M3 3.464L5 3.464M3 5.196L6 5.196M3 6.928L4 5.196M3.5 2.598L4.5 0.866M4 0L4.5 0.866M4 1.732L6 1.732M4 5.196L4.5 6.062M4 6.928L4.5 6.062M4.5 -.866L5 -1.732M4.5 -.866L5 0M4.5 0.866L6.5 0.866M4.5 4.33L5.5 2.598M4.5 4.33L5 5.196M4.5 6.062L6.5 6.062M5 0L6 -1.732M5 1.732L6 3.464M5 5.196L6 3.464M6 0L7 -1.732M6 0L7.5 2.598M6 1.732L6.5 0.866M6 1.732L7 3.464M6 3.464L7 3.464M6 5.196L7.5 2.598M6 5.196L7 6.928M6 6.928L6.5 6.062M6.5 -.866L7.5 0.866M6.5 -.866L7.5 -.866M6.5 4.33L7.5 6.062M6.5 4.33L7.5 4.33M7 1.732L7.5 0.866M7 1.732L9 1.732M7 6.928L7.5 6.062M7.5 -.866L8 -1.732M7.5 -.866L8.5 0.866M7.5 0.866L9.5 0.866M7.5 2.598L10.5 2.598M7.5 4.33L8.5 2.598M7.5 4.33L8.5 6.062M7.5 6.062L9.5 6.062M8 0L9 -1.732M8 5.196L9 3.464M8.5 -.866L10.5 -.866M8.5 2.598L9 3.464M8.5 4.33L10.5 4.33M9 1.732L10 0M9 1.732L9.5 2.598M9 3.464L11 3.464M9 6.928L10 5.196M9.5 -.866L10.5 0.866M9.5 2.598L10.5 0.866M9.5 4.33L10.5 6.062' fill='none' stroke='%23A48F6C' stroke-opacity='.14' stroke-width='.22' stroke-linecap='round'/%3E%3C/svg%3E");
+  --marker: light-dark(#FFE48F, #6B5512);
+}
+
+/* page frame */
+/* Streamlit's top bar is 3.75rem tall and turns solid when the sidebar is closed, so the page starts below it */
+[data-testid="stHeader"] { background: transparent; }
+/* the first layer is a veil that softens the pattern: raise 0.55 for fainter, lower it for stronger */
+[data-testid="stMain"] { --veil: light-dark(rgb(255 255 255 / 0.55), rgb(21 27 25 / 0.3)); background-image: linear-gradient(var(--veil), var(--veil)), var(--lattice); }
+/* the page is a mostly solid sheet over the pattern, so the pattern stays quiet behind text */
+[data-testid="stMainBlockContainer"] { width: calc(100% - 4rem); max-width: 1240px; margin: 3.75rem auto 2.5rem; padding: 2rem 2.75rem 4rem; background: light-dark(rgb(255 255 255 / 0.7), rgb(21 27 25 / 0.7)); }
+[data-testid="stExpander"] details, .st-key-entities { background-color: light-dark(#FFFFFF, #151B19); }
+[data-testid="stSidebarUserContent"] { padding-top: 0.25rem; }
+[data-testid="stTabPanel"], [data-baseweb="tab-panel"] { padding-top: 2rem; }
+[data-testid="stTabs"] [role="tablist"] { gap: 2rem; }
+[data-testid="stTabs"] [role="tab"] { padding: 0 0 0.7rem; height: auto; }
+[data-testid="stTabs"] [role="tab"] p { font-size: 1rem; }
+[data-testid="stTabs"] [role="tab"][aria-selected="true"] p { font-weight: 650; }
+[data-testid="stHeading"] h2, [data-testid="stHeading"] h3 { letter-spacing: -0.01em; padding: 0 0 0.6rem; }
+.gap { height: 1.5rem; }
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p { color: var(--muted); opacity: 1; }
+[data-testid="stCaptionContainer"] p { font-size: 0.875rem; line-height: 1.55; max-width: 78ch; }
+[data-testid="stWidgetLabel"] p { font-size: 0.875rem; font-weight: 550; }
+
+/* logo, lettering and folder heading */
+.brand { display: flex; align-items: center; gap: 0.7rem; font-family: var(--serif); font-size: 1.75rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1; }
+.brand img { width: 2.4rem; height: 2.4rem; flex: none; }
+.brand-sub { font-size: 0.875rem; opacity: 0.8; margin: 0.6rem 0 1.5rem; }
+.side-note { font-size: 0.875rem; line-height: 1.6; opacity: 0.85; }
+.folder { display: flex; align-items: baseline; justify-content: space-between; gap: 2rem; flex-wrap: wrap; margin-bottom: 0.9rem; }
+.folder h1 { font-size: 1.85rem; font-weight: 650; letter-spacing: -0.02em; line-height: 1.2; margin: 0; padding: 0; }
+.folder span { color: var(--muted); font-size: 0.9375rem; }
+
+/* words copied from a document */
+.src { font-family: var(--serif); font-size: 1.1rem; line-height: 1.65; max-width: 72ch; overflow-wrap: anywhere; }
+.src mark { background: var(--marker); color: inherit; padding: 0.08em 0.12em; }
+.src.page { white-space: pre-wrap; font-size: 1.05rem; }
+.note { color: var(--muted); font-size: 0.875rem; line-height: 1.55; }
+.told { font-weight: 620; margin-bottom: 0.15rem; }
+.num { color: var(--muted); font-weight: 450; }
+.verdict { font-weight: 620; font-size: 0.9375rem; line-height: 1.5; }
+.bad { color: var(--bad); } .warn { color: var(--warn); } .good { color: var(--good); }
+.pane-title { font-weight: 620; } .pane-title em { font-style: normal; font-weight: 500; color: var(--good); margin-left: 0.6rem; font-size: 0.875rem; }
+
+/* ruled rows: comparison, answers, ranked passages */
+.st-key-compare-head { border-bottom: 1.5px solid var(--rule-strong); padding-bottom: 0.9rem; }
+[class*="st-key-row-"] { border-bottom: 1px solid var(--rule); padding: 0.35rem 0 1.05rem; }
+[class*="st-key-row-"] [data-testid="stPopover"] button { padding: 0; min-height: 0; text-align: left; justify-content: flex-start; color: var(--accent); }
+[class*="st-key-row-"] [data-testid="stPopover"] button p { text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 0.25em; }
+[class*="st-key-row-"] [data-testid="stPopover"] button:hover p { text-decoration-color: currentColor; }
+.st-key-ranked { gap: 0; }
+.st-key-ranked [data-testid="stExpander"] details { border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; }
+.st-key-ranked [data-testid="stExpander"] summary { padding: 0.8rem 0; }
+.st-key-ranked [data-testid="stExpanderDetails"] { padding: 0 0 1.4rem 1.75rem; }
+
+/* list of names, dates and amounts */
+.st-key-entities [role="radiogroup"] { gap: 0; }
+.st-key-entities [role="radiogroup"] > * { padding: 0.45rem 0; }
+
+/* tables */
+.t { overflow-x: auto; }
+.t table { border-collapse: collapse; width: 100%; font-size: 0.9375rem; }
+.t th { text-align: left; font-weight: 600; font-size: 0.875rem; color: var(--muted); padding: 0 1.5rem 0.55rem 0; border: 0; border-bottom: 1.5px solid var(--rule-strong); vertical-align: bottom; }
+.t td { padding: 0.65rem 1.5rem 0.65rem 0; border: 0; border-bottom: 1px solid var(--rule); vertical-align: top; line-height: 1.5; }
+.t .n { text-align: right; font-variant-numeric: tabular-nums; }
+.t td:first-child { white-space: nowrap; } .t tr > :last-child { padding-right: 0; }
+
+.facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 0.4rem 1.5rem; margin: 0; font-size: 0.9375rem; }
+.facts dt { color: var(--muted); font-weight: 400; } .facts dd { margin: 0; overflow-wrap: anywhere; }
+
+/* transcript and minutes */
+.turn { margin: 0 0 1.35rem; }
+.turn h4 { font-size: 0.9375rem; font-weight: 620; margin: 0 0 0.25rem; padding: 0; }
+.span { display: grid; grid-template-columns: minmax(0, 1fr) 9.5rem; gap: 1.25rem; padding: 0.2rem 0; }
+.span .src, .minutes .src { font-size: 1.02rem; line-height: 1.6; }
+.span .role { font-size: 0.8125rem; line-height: 1.45; color: var(--muted); padding-top: 0.25rem; }
+.minutes h4 { font-size: 1rem; font-weight: 620; margin: 1.6rem 0 0.4rem; padding: 0; }
+.minutes h4:first-child { margin-top: 0; }
+.minutes .entry { padding: 0.55rem 0; border-bottom: 1px solid var(--rule); }
+
+[data-testid="stImage"] img { border: 1px solid var(--rule); }
+
+/* messages */
+[data-testid="stAlertContainer"] { padding: 0.8rem 1rem; }
+[data-testid="stAlertContainer"] p { font-size: 0.9375rem; line-height: 1.55; }
+
+/* login page */
+.login-panel { position: fixed; inset: 0 56% 0 0; z-index: 1; background: light-dark(#17382E, #0F211B); color: #F4F8F6; display: flex; flex-direction: column; justify-content: center; padding: 0 4rem; overflow: hidden; }
+.login-panel::before { content: ""; position: absolute; inset: -187px 0 0; z-index: -1; background-image: var(--lattice); opacity: 0.8; animation: drift 36s linear infinite; }
+.login-panel .brand { font-size: 3.6rem; gap: 1.3rem; }
+.login-panel .brand img { width: 5rem; height: 5rem; }
+.login-panel p { margin: 1.4rem 0 0; font-size: 1.05rem; opacity: 0.85; }
+.st-key-login { position: fixed; inset: 0 0 0 44%; justify-content: center; padding: 0 5rem; gap: 1.5rem; background: radial-gradient(ellipse 62% 42% at 38% 50%, light-dark(#FFFFFF, #151B19) 55%, transparent); }
+.st-key-login h1 { font-size: 1.85rem; font-weight: 650; letter-spacing: -0.02em; margin: 0 0 0.6rem; padding: 0; }
+.st-key-login p { font-size: 1.05rem; line-height: 1.6; max-width: 44ch; margin: 0; }
+.st-key-login .note { max-width: 52ch; }
+.st-key-login [data-testid="stButton"] button { padding: 0.6rem 2.25rem; }
+.st-key-login [data-testid="stButton"] button p { color: light-dark(#FFFFFF, #10211A); font-size: 1rem; font-weight: 600; }
+
+/* opening: the logo's line is drawn first (inside the logo itself), then the name and the rest follow */
+.login-panel .brand span { animation: unveil 0.8s 0.75s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.login-panel p { animation: rise 0.6s 1.25s ease-out both; }
+.st-key-login > * { animation: rise 0.6s 0.15s ease-out both; }
+@keyframes drift { to { transform: translateY(187px); } }
+@keyframes unveil { from { clip-path: inset(-20% 100% -20% 0); } to { clip-path: inset(-20% -5% -20% 0); } }
+@keyframes rise { from { opacity: 0; translate: 0 10px; } }
+@media (prefers-reduced-motion: reduce) { .login-panel::before, .login-panel *, .st-key-login > * { animation: none; } }
+
+@media (max-width: 900px) {
+  .login-panel { inset: 0 0 62% 0; padding: 0 1.5rem; }
+  .st-key-login { inset: 38% 0 0 0; padding: 0 1.5rem; }
+  [data-testid="stMainBlockContainer"] { width: calc(100% - 1rem); padding: 1.5rem 1.25rem 4rem; }
+  .span { grid-template-columns: 1fr; gap: 0; }
+}
+
+/* the question read from a petition is locked, but it still has to be readable */
+[data-testid="stTextArea"] textarea:disabled { -webkit-text-fill-color: currentColor; color: inherit; opacity: 1; }
+
+/* option labels wrap in a narrow window instead of being cut off */
+[data-testid="stCheckbox"] label, [data-testid="stCheckbox"] p { white-space: normal; overflow: visible; }

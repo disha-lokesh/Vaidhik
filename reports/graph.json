@@ -1,0 +1,1111 @@
+{
+  "tests": [
+    "Q01",
+    "Q03",
+    "Q09"
+  ],
+  "records": [
+    "sc-796c056cd27c4167",
+    "sc-2438a5933b0f5db1",
+    "statute-contract-extract",
+    "sc-a2ed0c333c005b26",
+    "sc-26aa2adfaf277f30",
+    "sc-7e4e483983b04ca5",
+    "sc-f62189e6648a7486",
+    "sc-d23901aaee6e01cd",
+    "sc-f779aac6b4d00d4a",
+    "sc-74f1b1c23655d62b",
+    "sc-c73270211798ec6e",
+    "sc-8fcec41b4f558d04"
+  ],
+  "nodes": [
+    {
+      "id": "sc-796c056cd27c4167",
+      "kind": "judgment",
+      "title": "Fateh Chand vs Balkishan Das",
+      "court": "Supreme Court of India",
+      "date": "1963-01-15",
+      "family": "family-48d44e95f30ff85b"
+    },
+    {
+      "id": "sc-2438a5933b0f5db1",
+      "kind": "judgment",
+      "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+      "court": "Supreme Court of India",
+      "date": "2003-04-17",
+      "family": "family-9eae361f9632a3ef"
+    },
+    {
+      "id": "statute-contract-extract",
+      "kind": "act_extract",
+      "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+      "court": null,
+      "date": null,
+      "family": "statute-contract-extract"
+    },
+    {
+      "id": "sc-a2ed0c333c005b26",
+      "kind": "judgment",
+      "title": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+      "court": "Supreme Court of India",
+      "date": "2015-01-09",
+      "family": "family-a330c08ff684ecce"
+    },
+    {
+      "id": "sc-26aa2adfaf277f30",
+      "kind": "judgment",
+      "title": "Maula Bux vs Union Of India (Uoi)",
+      "court": "Supreme Court of India",
+      "date": "1969-08-19",
+      "family": "family-0c1ed13a09bc2452"
+    },
+    {
+      "id": "sc-7e4e483983b04ca5",
+      "kind": "judgment",
+      "title": "Maula Bux vs Union Of India",
+      "court": "Supreme Court of India",
+      "date": "1969-08-19",
+      "family": "family-0c1ed13a09bc2452"
+    },
+    {
+      "id": "sc-f62189e6648a7486",
+      "kind": "judgment",
+      "title": "Delhi Development Authority vs Rajender Singh",
+      "court": "Supreme Court of India",
+      "date": "2023-02-24",
+      "family": "family-cdfcd2a2b1359087"
+    },
+    {
+      "id": "sc-d23901aaee6e01cd",
+      "kind": "judgment",
+      "title": "M/S. C.S. Company & Ors vs Kerala State Electricity Board",
+      "court": "Supreme Court of India",
+      "date": "1996-10-29",
+      "family": "family-970d070da4f30e7d"
+    },
+    {
+      "id": "sc-f779aac6b4d00d4a",
+      "kind": "judgment",
+      "title": "Khardah Company Ltd vs Raymon & Co. (India) Private, Ltd",
+      "court": "Supreme Court of India",
+      "date": "1962-05-04",
+      "family": "family-5051b78ed81fd246"
+    },
+    {
+      "id": "sc-74f1b1c23655d62b",
+      "kind": "judgment",
+      "title": "The State Of Gujarat And Anr. vs M/S. Saw Pipes Ltd. (Known As Jindal Saw ...",
+      "court": "Supreme Court of India",
+      "date": "2023-04-17",
+      "family": "family-4f8ab34353377c78"
+    },
+    {
+      "id": "sc-c73270211798ec6e",
+      "kind": "judgment",
+      "title": "Prabhakaran vs State Of Kerala",
+      "court": "Supreme Court of India",
+      "date": "2007-06-21",
+      "family": "family-a8d5e1e61cbff630"
+    },
+    {
+      "id": "sc-8fcec41b4f558d04",
+      "kind": "judgment",
+      "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+      "court": "Supreme Court of India",
+      "date": "1953-11-16",
+      "family": "family-bf43129ed0d3f62b"
+    },
+    {
+      "id": "Indian Contract Act s.70",
+      "kind": "law_section",
+      "title": "Indian Contract Act s.70"
+    },
+    {
+      "id": "Indian Contract Act s.71",
+      "kind": "law_section",
+      "title": "Indian Contract Act s.71"
+    },
+    {
+      "id": "Indian Contract Act s.72",
+      "kind": "law_section",
+      "title": "Indian Contract Act s.72"
+    },
+    {
+      "id": "Indian Contract Act s.73",
+      "kind": "law_section",
+      "title": "Indian Contract Act s.73"
+    },
+    {
+      "id": "Indian Contract Act s.74",
+      "kind": "law_section",
+      "title": "Indian Contract Act s.74"
+    },
+    {
+      "id": "Indian Contract Act s.75",
+      "kind": "law_section",
+      "title": "Indian Contract Act s.75"
+    },
+    {
+      "id": "s.74 (Act not named)",
+      "kind": "unclear_section",
+      "title": "s.74 (Act not named)"
+    },
+    {
+      "id": "s.75 (Act not named)",
+      "kind": "unclear_section",
+      "title": "s.75 (Act not named)"
+    },
+    {
+      "id": "s.73 (Act not named)",
+      "kind": "unclear_section",
+      "title": "s.73 (Act not named)"
+    },
+    {
+      "id": "s.70 (Act not named)",
+      "kind": "unclear_section",
+      "title": "s.70 (Act not named)"
+    }
+  ],
+  "edges": [
+    {
+      "from": "sc-796c056cd27c4167",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-796c056cd27c4167#0002",
+      "document_id": "sc-796c056cd27c4167",
+      "start": 2883,
+      "end": 2888,
+      "text": "but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulati"
+    },
+    {
+      "from": "sc-796c056cd27c4167",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-796c056cd27c4167#0016",
+      "document_id": "sc-796c056cd27c4167",
+      "start": 23087,
+      "end": 23097,
+      "text": "Section 74 of the Indian Contract Act deals with the measure of damages in two classes of"
+    },
+    {
+      "from": "sc-796c056cd27c4167",
+      "to": "s.74 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-796c056cd27c4167#0017",
+      "document_id": "sc-796c056cd27c4167",
+      "start": 24867,
+      "end": 24872,
+      "text": "tion which may be awarded to the plaintiff, it is necessary to consider whether s. 74 applies to stipulations for forfeiture of amounts deposited or paid under the c"
+    },
+    {
+      "from": "sc-796c056cd27c4167",
+      "to": "s.74 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-796c056cd27c4167#0019",
+      "document_id": "sc-796c056cd27c4167",
+      "start": 27649,
+      "end": 27654,
+      "text": "sa Aiyar v. Appavu Padeyschi (1), the Madras High Court seems to have held that s. 74 applies where a sum is named as penalty to be paid in future in case of breach,"
+    },
+    {
+      "from": "sc-796c056cd27c4167",
+      "to": "s.74 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-796c056cd27c4167#0020",
+      "document_id": "sc-796c056cd27c4167",
+      "start": 29210,
+      "end": 29220,
+      "text": "s of the contract expressly or by clear implication are liable to be forfeited. Section 74 declares the law as to liability upon breach of contract where compensation is"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "s.75 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0003",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 3938,
+      "end": 3948,
+      "text": "the award was induced or affected by fraud or corruption or was in violation of Section 75 or Section 81.\" For our purpose, it is not necessary to refer to the scope of s"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "s.73 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0025",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 33817,
+      "end": 33827,
+      "text": "ibunal, the proceedings or the award. A party may lose the right to object (see Section 73) and the right to apply is subject to the restrictions in [section 70(2)] and ("
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "s.73 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0063",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 87460,
+      "end": 87470,
+      "text": "(3) Section 74 is to be read along with Section 73 and, therefore, in every case of breach of contract, the person aggrieved by th"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "s.70 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0025",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 33887,
+      "end": 33897,
+      "text": "ject (see Section 73) and the right to apply is subject to the restrictions in [section 70(2)] and (3). (2) Serious irregularity means an irregularity of one or more of"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0036",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 48567,
+      "end": 48577,
+      "text": "submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awa"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0041",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 56331,
+      "end": 56349,
+      "text": "issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0044",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 59861,
+      "end": 59871,
+      "text": "ame. With regard to claim of remaining sum of Rs.24000/-, the Court referred to Section 74 of Indian Contract Act and observed that Section 74 deals with the measure of d"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0047",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 64963,
+      "end": 64973,
+      "text": "of the claim whether it be for liquidated damages or for unliquidated damages. Section 74 of the Indian Contract Act eliminates the somewhat elaborate refinements made u"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0058",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 80063,
+      "end": 80081,
+      "text": "foresaid reasoning recorded by the arbitral tribunal that it failed to consider Sections 73 and 74 of the Indian Contract Act and the ratio [laid down in] Fateh Chand's case (sup"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0061",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 85863,
+      "end": 85880,
+      "text": "not liable to pay compensation. It would be against the specific provisions of Section 73 and 74 of the Indian Contract Act. There was nothing on record that compensation conte"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0069",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 95108,
+      "end": 95126,
+      "text": "ssible to assess the damages or prove the same. Such situation is taken care by Sections 73 and 74 of the Contract Act and in the present case by specific terms of the contract."
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Indian Contract Act s.73",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0041",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 56331,
+      "end": 56349,
+      "text": "issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Indian Contract Act s.73",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0058",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 80063,
+      "end": 80081,
+      "text": "foresaid reasoning recorded by the arbitral tribunal that it failed to consider Sections 73 and 74 of the Indian Contract Act and the ratio [laid down in] Fateh Chand's case (sup"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Indian Contract Act s.73",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0061",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 85863,
+      "end": 85880,
+      "text": "not liable to pay compensation. It would be against the specific provisions of Section 73 and 74 of the Indian Contract Act. There was nothing on record that compensation conte"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Indian Contract Act s.73",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0062",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 87387,
+      "end": 87397,
+      "text": "the breach is required to pay such compensation and that is what is provided in Section 73 of the Contract Act."
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Indian Contract Act s.73",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0069",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 95108,
+      "end": 95126,
+      "text": "ssible to assess the damages or prove the same. Such situation is taken care by Sections 73 and 74 of the Contract Act and in the present case by specific terms of the contract."
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "s.74 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0045",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 61569,
+      "end": 61574,
+      "text": "but only to award reasonable compensation is statutorily imposed upon courts by S. 74. In all cases, therefore, where there is a stipulation in the nature of penalty"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "s.74 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0063",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 87424,
+      "end": 87434,
+      "text": "(3) Section 74 is to be read along with Section 73 and, therefore, in every case of breach of"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Indian Contract Act s.70",
+      "relation": "mentions",
+      "passage_id": "sc-2438a5933b0f5db1#0046",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 63657,
+      "end": 63667,
+      "text": "ure of earnest money under a contract for sale of property does not fall within Section 70 of the Contract Act, if the amount is reasonable, because the forfeiture of a r"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "sc-796c056cd27c4167",
+      "relation": "cites",
+      "passage_id": "sc-2438a5933b0f5db1#0041",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 56492,
+      "end": 56520,
+      "text": ". v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] U"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "sc-796c056cd27c4167",
+      "relation": "cites",
+      "passage_id": "sc-2438a5933b0f5db1#0044",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 59360,
+      "end": 59378,
+      "text": "to prove the same. Now, we would refer to various decisions on the subject. In Fateh Chand's case (supra), the plaintiff made a claim to forfeit a sum of Rs.25000/- received by"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "sc-796c056cd27c4167",
+      "relation": "cites",
+      "passage_id": "sc-2438a5933b0f5db1#0058",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 80138,
+      "end": 80156,
+      "text": "ider Sections 73 and 74 of the Indian Contract Act and the ratio [laid down in] Fateh Chand's case (supra) wherein it is specifically held that jurisdiction of the Court to award"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "sc-26aa2adfaf277f30",
+      "relation": "cites",
+      "passage_id": "sc-2438a5933b0f5db1#0041",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 56550,
+      "end": 56568,
+      "text": "Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "sc-26aa2adfaf277f30",
+      "relation": "cites",
+      "passage_id": "sc-2438a5933b0f5db1#0046",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 62219,
+      "end": 62235,
+      "text": "The aforesaid case and other cases were referred to by three Judge Bench in Maula Bux's case (supra) wherein the Court held thus: - \"... It is true that in every case of br"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "sc-26aa2adfaf277f30",
+      "relation": "cites",
+      "passage_id": "sc-2438a5933b0f5db1#0048",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 66975,
+      "end": 66991,
+      "text": "ch in [Fateh Chand]'s case or the decision rendered by the three Judge Bench in Maula Bux's case. Further, in M/s [H.M. Kamaluddin Ansari and Co. v."
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "sc-26aa2adfaf277f30",
+      "relation": "cites",
+      "passage_id": "sc-2438a5933b0f5db1#0057",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 79415,
+      "end": 79429,
+      "text": "ral tribunal observed that in view of the decisions rendered in Fateh Chand and Maula Bux cases, \"all that we are required to consider is whether the respondents have establi"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "sc-26aa2adfaf277f30",
+      "relation": "cites",
+      "passage_id": "sc-2438a5933b0f5db1#0059",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 82562,
+      "end": 82578,
+      "text": "re to be purchased for manufacturing yarn, consideration would be different. In Maula Bux's case (supra), plaintiff - Maula Bux entered into a contract with the Government of I"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "sc-26aa2adfaf277f30",
+      "relation": "cites",
+      "passage_id": "sc-2438a5933b0f5db1#0060",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 84027,
+      "end": 84043,
+      "text": "for. But no such attempt was made. Hence, claim for damages was not granted. In Maula Bux's case (supra), the Court has specifically held that it is true that in every case of"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "sc-7e4e483983b04ca5",
+      "relation": "cites",
+      "passage_id": "sc-2438a5933b0f5db1#0041",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 56550,
+      "end": 56568,
+      "text": "Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "sc-7e4e483983b04ca5",
+      "relation": "cites",
+      "passage_id": "sc-2438a5933b0f5db1#0046",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 62219,
+      "end": 62235,
+      "text": "The aforesaid case and other cases were referred to by three Judge Bench in Maula Bux's case (supra) wherein the Court held thus: - \"... It is true that in every case of br"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "sc-7e4e483983b04ca5",
+      "relation": "cites",
+      "passage_id": "sc-2438a5933b0f5db1#0048",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 66975,
+      "end": 66991,
+      "text": "ch in [Fateh Chand]'s case or the decision rendered by the three Judge Bench in Maula Bux's case. Further, in M/s [H.M. Kamaluddin Ansari and Co. v."
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "sc-7e4e483983b04ca5",
+      "relation": "cites",
+      "passage_id": "sc-2438a5933b0f5db1#0057",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 79415,
+      "end": 79429,
+      "text": "ral tribunal observed that in view of the decisions rendered in Fateh Chand and Maula Bux cases, \"all that we are required to consider is whether the respondents have establi"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "sc-7e4e483983b04ca5",
+      "relation": "cites",
+      "passage_id": "sc-2438a5933b0f5db1#0059",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 82562,
+      "end": 82578,
+      "text": "re to be purchased for manufacturing yarn, consideration would be different. In Maula Bux's case (supra), plaintiff - Maula Bux entered into a contract with the Government of I"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "sc-7e4e483983b04ca5",
+      "relation": "cites",
+      "passage_id": "sc-2438a5933b0f5db1#0060",
+      "document_id": "sc-2438a5933b0f5db1",
+      "start": 84027,
+      "end": 84043,
+      "text": "for. But no such attempt was made. Hence, claim for damages was not granted. In Maula Bux's case (supra), the Court has specifically held that it is true that in every case of"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0030",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 33097,
+      "end": 33107,
+      "text": "30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0033",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 35898,
+      "end": 35908,
+      "text": "33. Section 74 occurs in Chapter 6 of the Indian Contract Act, 1872 which reads \"Of the conseq"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0034",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 37349,
+      "end": 37359,
+      "text": "aming amounts to be paid in case of breach, and stipulations by way of penalty Section 74 of the Indian Contract Act deals with the measure of damages in two classes of"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0037",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 40601,
+      "end": 40611,
+      "text": "propertymovable or immovable-if the amount is reasonable, does not fall within Section 74. That has been decided in several cases:Kunwar Chiranjit Singh v. Har Swarup, A"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0042",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 46827,
+      "end": 46845,
+      "text": "foresaid reasoning recorded by the Arbitral Tribunal that it failed to consider Sections 73 and 74 of the Indian Contract Act and the ratio [laid down in] Fateh Chand case [AIR 1"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0044",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 49113,
+      "end": 49131,
+      "text": "not liable to pay compensation. It would be against the specific provisions of Sections 73 and 74 of the Indian Contract Act. There was nothing on record that compensation conte"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0048",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 53257,
+      "end": 53267,
+      "text": "those circumstances that this Court proceeded to consider the applicability of Section 74 of the Contract Act. (At page 143)\""
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0051",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 55465,
+      "end": 55475,
+      "text": "of the above authorities, the law on compensation for breach of contract under Section 74 can be stated to be as follows:- Where a sum is named in a contract as a liquid"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "s.74 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0031",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 34153,
+      "end": 34163,
+      "text": "to be computed with reference to the date of the breach of the contract.\" 31. Section 74 as it originally stood read thus: \"When a contract has been broken, if a sum is"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "s.74 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0035",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 39024,
+      "end": 39034,
+      "text": "y made the contract, to be likely to result from the breach.\"(At page 526, 527) Section 74 declares the law as to liability upon breach of contract where compensation is"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "s.74 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0043",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 47452,
+      "end": 47462,
+      "text": "t to be likely to result from the breach of it. This section is to be read with Section 74, which deals with penalty stipulated in the contract, inter alia (relevant for"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "s.74 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0046",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 50686,
+      "end": 50696,
+      "text": "(3) Section 74 is to be read along with Section 73 and, therefore, in every case of breach of"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "s.74 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0049",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 53565,
+      "end": 53575,
+      "text": "forfeiture of earnest money under a contract if reasonable does not fall within Section 74, and would fall within Section 74 only if earnest money is considered a penalty"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "s.74 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0050",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 54865,
+      "end": 54875,
+      "text": "which earnest money has to be paid) may well have been rejected. In such cases, Section 74 may not be attracted on its plain language because it applies only \"when a cont"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "s.74 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0052",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 57128,
+      "end": 57138,
+      "text": "d in the contract, if a genuine pre-estimate of damage or loss, can be awarded. Section 74 will apply to cases of forfeiture of earnest money under a contract. Where, how"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "Indian Contract Act s.73",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0033",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 36052,
+      "end": 36070,
+      "text": "s \"Of the consequences of breach of contract\". It is in fact sandwiched between Sections 73 and 75 which deal with compensation for loss or damage caused by breach of contract an"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "Indian Contract Act s.73",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0042",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 46827,
+      "end": 46845,
+      "text": "foresaid reasoning recorded by the Arbitral Tribunal that it failed to consider Sections 73 and 74 of the Indian Contract Act and the ratio [laid down in] Fateh Chand case [AIR 1"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "Indian Contract Act s.73",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0044",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 49113,
+      "end": 49131,
+      "text": "not liable to pay compensation. It would be against the specific provisions of Sections 73 and 74 of the Indian Contract Act. There was nothing on record that compensation conte"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "Indian Contract Act s.73",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0045",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 50649,
+      "end": 50659,
+      "text": "the breach is required to pay such compensation and that is what is provided in Section 73 of the Contract Act."
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "Indian Contract Act s.73",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0051",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 56400,
+      "end": 56410,
+      "text": "that are applicable to the law of contract, which are to be found inter alia in Section 73 of the Contract Act. Since Section 74 awards reasonable compensation for damage"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "Indian Contract Act s.75",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0033",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 36052,
+      "end": 36070,
+      "text": "s \"Of the consequences of breach of contract\". It is in fact sandwiched between Sections 73 and 75 which deal with compensation for loss or damage caused by breach of contract an"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "s.73 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0043",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 47178,
+      "end": 47188,
+      "text": "cept as to the maximum stipulated; and compensation has to be reasonable. Under Section 73, when a contract has been broken, the party who suffers by such breach is entit"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "s.73 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-a2ed0c333c005b26#0046",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 50722,
+      "end": 50732,
+      "text": "(3) Section 74 is to be read along with Section 73 and, therefore, in every case of breach of contract, the person aggrieved by th"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "sc-796c056cd27c4167",
+      "relation": "cites",
+      "passage_id": "sc-a2ed0c333c005b26#0034",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 36470,
+      "end": 36498,
+      "text": "34. In Fateh Chand v. Balkishan Das, 1964 SCR (1) 515, this Court held: \"The section is clearly an attempt to elimi"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "sc-796c056cd27c4167",
+      "relation": "cites",
+      "passage_id": "sc-a2ed0c333c005b26#0042",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 46902,
+      "end": 46918,
+      "text": "ider Sections 73 and 74 of the Indian Contract Act and the ratio [laid down in] Fateh Chand case [AIR 1963 SC 140:"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "sc-796c056cd27c4167",
+      "relation": "cites",
+      "passage_id": "sc-a2ed0c333c005b26#0047",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 51469,
+      "end": 51487,
+      "text": "38. It will be seen that when it comes to forfeiture of earnest money, in Fateh Chand's case, counsel for the appellant conceded on facts that Rs.1,000/- deposited as earne"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "sc-796c056cd27c4167",
+      "relation": "cites",
+      "passage_id": "sc-a2ed0c333c005b26#0049",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 53768,
+      "end": 53786,
+      "text": "arose for decision in that case. The law [laid down by] a Bench of 5 Judges in Fateh Chand's case is that all stipulations naming amounts to be paid in case of breach would be c"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "sc-2438a5933b0f5db1",
+      "relation": "cites",
+      "passage_id": "sc-a2ed0c333c005b26#0042",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 46667,
+      "end": 46679,
+      "text": "37. And finally in ONGC Ltd. v. Saw Pipes Ltd., (2003) 5 SCC 705, it was held: \"64. It is apparent from the aforesaid rea"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "sc-26aa2adfaf277f30",
+      "relation": "cites",
+      "passage_id": "sc-a2ed0c333c005b26#0037",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 40398,
+      "end": 40416,
+      "text": "35. Similarly, in Maula Bux v. Union of India (UOI), 1970 (1) SCR 928, it was held: \"Forfeiture of earnest money und"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "sc-26aa2adfaf277f30",
+      "relation": "cites",
+      "passage_id": "sc-a2ed0c333c005b26#0049",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 53363,
+      "end": 53379,
+      "text": "40. From the above, it is clear that this Court held that Maula Bux's case was not, on facts, a case that related to earnest money. Consequently, the obse"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "sc-7e4e483983b04ca5",
+      "relation": "cites",
+      "passage_id": "sc-a2ed0c333c005b26#0037",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 40398,
+      "end": 40416,
+      "text": "35. Similarly, in Maula Bux v. Union of India (UOI), 1970 (1) SCR 928, it was held: \"Forfeiture of earnest money und"
+    },
+    {
+      "from": "sc-a2ed0c333c005b26",
+      "to": "sc-7e4e483983b04ca5",
+      "relation": "cites",
+      "passage_id": "sc-a2ed0c333c005b26#0049",
+      "document_id": "sc-a2ed0c333c005b26",
+      "start": 53363,
+      "end": 53379,
+      "text": "40. From the above, it is clear that this Court held that Maula Bux's case was not, on facts, a case that related to earnest money. Consequently, the obse"
+    },
+    {
+      "from": "sc-26aa2adfaf277f30",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-26aa2adfaf277f30#0003",
+      "document_id": "sc-26aa2adfaf277f30",
+      "start": 3099,
+      "end": 3109,
+      "text": "due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of"
+    },
+    {
+      "from": "sc-26aa2adfaf277f30",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-26aa2adfaf277f30#0006",
+      "document_id": "sc-26aa2adfaf277f30",
+      "start": 6282,
+      "end": 6292,
+      "text": "5. Section 74 of the Contract Act provides: When a contract has been broken, if a sum is name"
+    },
+    {
+      "from": "sc-26aa2adfaf277f30",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-26aa2adfaf277f30#0009",
+      "document_id": "sc-26aa2adfaf277f30",
+      "start": 10897,
+      "end": 10907,
+      "text": "Reliance in support of this contention was placed upon the expression (used in Section 74 of the Contract Act), \"the party complaining of the breach is entitled, whether"
+    },
+    {
+      "from": "sc-26aa2adfaf277f30",
+      "to": "s.74 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-26aa2adfaf277f30#0007",
+      "document_id": "sc-26aa2adfaf277f30",
+      "start": 8121,
+      "end": 8131,
+      "text": "er no warrant for the assumption made by some of the High Courts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amou"
+    },
+    {
+      "from": "sc-26aa2adfaf277f30",
+      "to": "s.74 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-26aa2adfaf277f30#0008",
+      "document_id": "sc-26aa2adfaf277f30",
+      "start": 9720,
+      "end": 9730,
+      "text": "property-movable or immovable-if the amount is reasonable, does not fall within Section 74. That has been decided in several cases: Kunwar Chiranjit Singh v. Har Swarup A"
+    },
+    {
+      "from": "sc-26aa2adfaf277f30",
+      "to": "sc-796c056cd27c4167",
+      "relation": "cites",
+      "passage_id": "sc-26aa2adfaf277f30#0003",
+      "document_id": "sc-26aa2adfaf277f30",
+      "start": 3204,
+      "end": 3232,
+      "text": "t Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect"
+    },
+    {
+      "from": "sc-7e4e483983b04ca5",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-7e4e483983b04ca5#0000",
+      "document_id": "sc-7e4e483983b04ca5",
+      "start": 312,
+      "end": 317,
+      "text": "RF 1970 SC1986 (33) F 1973 SC1098 (3,4) ACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goo"
+    },
+    {
+      "from": "sc-7e4e483983b04ca5",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-7e4e483983b04ca5#0001",
+      "document_id": "sc-7e4e483983b04ca5",
+      "start": 2152,
+      "end": 2157,
+      "text": "ontract for sale of property, if the amount is reasonable, does not fall within s. 74 of the Contract Act. [933-D]. Kunwar Chiranjit Singh v. Har Swarup, A.I.R. 1926"
+    },
+    {
+      "from": "sc-7e4e483983b04ca5",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-7e4e483983b04ca5#0005",
+      "document_id": "sc-7e4e483983b04ca5",
+      "start": 7125,
+      "end": 7130,
+      "text": "due performance of a contract, where the amount forfeited is not unreasonable, s. 74 of the Contract Act has no application.The Court observed that the decision of"
+    },
+    {
+      "from": "sc-7e4e483983b04ca5",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-7e4e483983b04ca5#0007",
+      "document_id": "sc-7e4e483983b04ca5",
+      "start": 10296,
+      "end": 10306,
+      "text": "performance of the contracts.Such deposits cannot be regarded as earnest money. Section 74 of the Contract Act provides: \"When a contract has been broken, if a sum is nam"
+    },
+    {
+      "from": "sc-7e4e483983b04ca5",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-7e4e483983b04ca5#0008",
+      "document_id": "sc-7e4e483983b04ca5",
+      "start": 10931,
+      "end": 10936,
+      "text": "authority, no doubt coloured by the view which was taken in English cases, that s. 74 of the Contract Act has no application to cases of deposit for due performance"
+    },
+    {
+      "from": "sc-7e4e483983b04ca5",
+      "to": "Indian Contract Act s.74",
+      "relation": "mentions",
+      "passage_id": "sc-7e4e483983b04ca5#0011",
+      "document_id": "sc-7e4e483983b04ca5",
+      "start": 14898,
+      "end": 14903,
+      "text": "Reliance in support of this contention was placed upon the expression (used in s. 74 of the Contract Act), \"the party complaining of the breach is entitled, whether"
+    },
+    {
+      "from": "sc-7e4e483983b04ca5",
+      "to": "s.74 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-7e4e483983b04ca5#0002",
+      "document_id": "sc-7e4e483983b04ca5",
+      "start": 2935,
+      "end": 2940,
+      "text": "\"whether or not actual damage or loss is proved to have been caused thereby\" in s. 74 is intended to cover different classes of contracts which come before the court"
+    },
+    {
+      "from": "sc-7e4e483983b04ca5",
+      "to": "s.74 (Act not named)",
+      "relation": "mentions",
+      "passage_id": "sc-7e4e483983b04ca5#0010",
+      "document_id": "sc-7e4e483983b04ca5",
+      "start": 12869,
+      "end": 12874,
+      "text": "15. only to award reasonable compensation is statutorily imposed upon courts by s. 74. In all cases,. there fore, where there is a stipulation in the nature of penal"
+    },
+    {
+      "from": "sc-7e4e483983b04ca5",
+      "to": "sc-796c056cd27c4167",
+      "relation": "cites",
+      "passage_id": "sc-7e4e483983b04ca5#0001",
+      "document_id": "sc-7e4e483983b04ca5",
+      "start": 2547,
+      "end": 2575,
+      "text": "ndertaking is in the nature of a penalty and, s. 74 applied thereto. [933 E- F] Fateh Chand v. Balkishan Dass, [1964] 1 S.C.R. 515, relied on. Contrary view in Natesa Aiyar v. Appavu Paday"
+    },
+    {
+      "from": "sc-7e4e483983b04ca5",
+      "to": "sc-796c056cd27c4167",
+      "relation": "cites",
+      "passage_id": "sc-7e4e483983b04ca5#0005",
+      "document_id": "sc-7e4e483983b04ca5",
+      "start": 7224,
+      "end": 7252,
+      "text": "ct Act has no application.The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass(1) did not purport to overrule the previous \"trend of authorities\" to the effe"
+    },
+    {
+      "from": "sc-7e4e483983b04ca5",
+      "to": "sc-796c056cd27c4167",
+      "relation": "cites",
+      "passage_id": "sc-7e4e483983b04ca5#0008",
+      "document_id": "sc-7e4e483983b04ca5",
+      "start": 11290,
+      "end": 11308,
+      "text": "). But this view is no longer good law in view of the judgment of this Court in Fateh Chand's case(4). This Court observed at p. 526: \"Section 74 of the Indian Contract Act deals"
+    },
+    {
+      "from": "Indian Contract Act s.70",
+      "to": "statute-contract-extract",
+      "relation": "set_out_in",
+      "passage_id": "statute-contract-extract#0000",
+      "document_id": "statute-contract-extract",
+      "start": 448,
+      "end": 512,
+      "text": "vernment the sum due from A. A is bound to make good to B the amount so paid. 70.Obligation of person enjoying benefit of non-gratuitous act.—Where a person lawfully does anything for another person, or delivers anything"
+    },
+    {
+      "from": "Indian Contract Act s.71",
+      "to": "statute-contract-extract",
+      "relation": "set_out_in",
+      "passage_id": "statute-contract-extract#0000",
+      "document_id": "statute-contract-extract",
+      "start": 1088,
+      "end": 1126,
+      "text": "ation from B, if the circumstances show that he intended to act gratuitously. 71.Responsibility of finder of goods.—A person who finds goods belonging to another, and takes them into his custody,"
+    },
+    {
+      "from": "Indian Contract Act s.72",
+      "to": "statute-contract-extract",
+      "relation": "set_out_in",
+      "passage_id": "statute-contract-extract#0000",
+      "document_id": "statute-contract-extract",
+      "start": 1260,
+      "end": 1358,
+      "text": "es them into his custody, is subject to the same responsibility as a bailee2. 72. Liability of person to whom money is paid, or thing delivered, by mistake or under coercion.—A person to whom money has been paid, or anything delivered, by mistake or under"
+    },
+    {
+      "from": "Indian Contract Act s.73",
+      "to": "statute-contract-extract",
+      "relation": "set_out_in",
+      "passage_id": "statute-contract-extract#0001",
+      "document_id": "statute-contract-extract",
+      "start": 1996,
+      "end": 2061,
+      "text": "s illegally excessive. CHAPTER VI OF THE CONSEQUENCES OF BREACH OF CONTRACT 73.Compensation for loss or damage caused by breach of contract.—When a contract has been broken, the party who suffers by such breach is entitl"
+    },
+    {
+      "from": "Indian Contract Act s.74",
+      "to": "statute-contract-extract",
+      "relation": "set_out_in",
+      "passage_id": "statute-contract-extract#0008",
+      "document_id": "statute-contract-extract",
+      "start": 11960,
+      "end": 12030,
+      "text": "e first, but not the sum of money which B lost by arriving in Sydney too late. 74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has been broken, if a sum is named in the contract as the amo"
+    },
+    {
+      "from": "Indian Contract Act s.75",
+      "to": "statute-contract-extract",
+      "relation": "set_out_in",
+      "passage_id": "statute-contract-extract#0010",
+      "document_id": "statute-contract-extract",
+      "start": 15444,
+      "end": 15511,
+      "text": "talment, the whole shall become due. This is a stipulation by way of penalty.] 75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully rescinds a contract is entitled to compensation for any"
+    }
+  ]
+}

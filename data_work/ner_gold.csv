@@ -1,0 +1,86 @@
+page_key,start,end,text,label,status,note
+controlled-ocr-en@v1#p1,101,113,OCR-2026-004,REFERENCE_ID,ok,
+controlled-ocr-en@v1#p1,137,148,"INR 480,000",AMOUNT,ok,
+controlled-ocr-en@v1#p1,174,184,"INR 80,000",AMOUNT,ok,
+controlled-ocr-hi@v1#p1,116,129,000२-2026-004,REFERENCE_ID,added,"invoice number, as OCR read it"
+controlled-ocr-hi@v1#p1,147,161,"4,80,000 रुपये",AMOUNT,ok,
+controlled-ocr-hi@v1#p1,176,188,"80,000 रुपये",AMOUNT,ok,
+statute-contract-extract-source@download-snapshot#p31,1780,1788,Calcutta,ORG,wrong,"a city, not an organisation"
+statute-contract-extract-source@download-snapshot#p31,3318,3336,Central Government,ORG,fix,tagger said: the 2[Central Government = ORG; footnote mark taken in
+statute-contract-extract-source@download-snapshot#p31,3351,3367,State Government,ORG,added,
+statute-contract-extract-source@download-snapshot#p31,3637,3647,Government,ORG,wrong,"any government, not a specific name"
+statute-contract-extract-source@download-snapshot#p31,3812,3821,"Rs. 1,000",AMOUNT,ok,
+statute-contract-extract-source@download-snapshot#p31,3844,3851,Rs. 500,AMOUNT,ok,
+statute-contract-extract-source@download-snapshot#p31,3885,3892,Rs. 500,AMOUNT,ok,
+statute-contract-extract-source@download-snapshot#p31,3972,3981,"Rs. 1,000",AMOUNT,ok,
+statute-contract-extract-source@download-snapshot#p31,3990,3995,Court,ORG,wrong,"any court, not a specific name"
+statute-contract-extract-source@download-snapshot#p31,4105,4114,"Rs. 5,000",AMOUNT,ok,
+statute-contract-extract-source@download-snapshot#p31,4205,4214,"Rs. 5,000",AMOUNT,ok,
+statute-contract-extract-source@download-snapshot#p31,4223,4228,Court,ORG,wrong,"any court, not a specific name"
+statute-contract-extract-source@download-snapshot#p31,4306,4313,Rs. 500,AMOUNT,ok,
+statute-contract-extract-source@download-snapshot#p31,4327,4332,Court,ORG,wrong,"any court, not a specific name"
+statute-contract-extract-source@download-snapshot#p31,4493,4506,Act 6 of 1899,LAW_REF,added,
+statute-contract-extract-source@download-snapshot#p31,4508,4512,s. 4,LAW_REF,ok,
+statute-contract-extract-source@download-snapshot#p31,4541,4546,s. 74,LAW_REF,ok,
+statute-contract-extract-source@download-snapshot#p31,4565,4574,A.O. 1937,LAW_REF,added,Adaptation Order
+statute-contract-extract-source@download-snapshot#p31,4581,4600,Government of India,ORG,added,
+statute-contract-extract-source@download-snapshot#p31,4620,4629,A.O. 1950,LAW_REF,added,Adaptation Order
+statute-contract-extract-source@download-snapshot#p31,4636,4657,Provincial Government,ORG,added,
+matter-a-petition@v1#p1,0,16,ASTER COMPONENTS,ORG,added,company name in the title
+matter-a-petition@v1#p1,120,136,Aster Components,ORG,ok,
+matter-a-petition@v1#p1,157,175,Horizon Assemblies,ORG,ok,
+matter-a-petition@v1#p1,197,207,PO-2026-17,REFERENCE_ID,ok,
+matter-a-petition@v1#p1,217,229,INV-2026-017,REFERENCE_ID,ok,
+matter-a-petition@v1#p1,237,248,"INR 480,000",AMOUNT,ok,
+matter-a-petition@v1#p1,276,292,12 February 2026,DATE,ok,
+matter-a-petition@v1#p1,316,329,15 March 2026,DATE,ok,
+matter-a-petition@v1#p1,376,386,"INR 80,000",AMOUNT,ok,
+matter-a-petition@v1#p1,396,407,"INR 400,000",AMOUNT,ok,
+matter-a-petition@v1#p1,468,478,"INR 80,000",AMOUNT,ok,
+matter-a-petition@v1#p1,543,556,29 March 2026,DATE,ok,
+matter-a-petition@v1#p1,934,945,A-CEDAR-741,REFERENCE_ID,ok,
+matter-a-response@v1#p1,0,18,HORIZON ASSEMBLIES,ORG,added,company name in the title
+matter-a-response@v1#p1,125,143,Horizon Assemblies,ORG,ok,
+matter-a-response@v1#p1,156,172,Aster Components,ORG,ok,
+matter-a-response@v1#p1,199,209,PO-2026-17,REFERENCE_ID,ok,
+matter-a-response@v1#p1,222,234,INV-2026-017,REFERENCE_ID,ok,
+matter-a-response@v1#p1,239,250,"INR 480,000",AMOUNT,ok,
+matter-a-response@v1#p1,322,333,"INR 480,000",AMOUNT,ok,
+matter-a-response@v1#p1,346,359,28 March 2026,DATE,ok,
+matter-a-response@v1#p1,399,411,TXN-CEDAR-17,REFERENCE_ID,ok,
+matter-a-response@v1#p1,466,479,29 March 2026,DATE,ok,
+matter-a-response@v1#p1,786,797,A-CEDAR-741,REFERENCE_ID,ok,
+matter-a-response@v2#p1,0,18,HORIZON ASSEMBLIES,ORG,added,company name in the title
+matter-a-response@v2#p1,125,143,Horizon Assemblies,ORG,ok,
+matter-a-response@v2#p1,156,172,Aster Components,ORG,ok,
+matter-a-response@v2#p1,199,209,PO-2026-17,REFERENCE_ID,ok,
+matter-a-response@v2#p1,222,234,INV-2026-017,REFERENCE_ID,ok,
+matter-a-response@v2#p1,239,250,"INR 480,000",AMOUNT,ok,
+matter-a-response@v2#p1,322,333,"INR 480,000",AMOUNT,ok,
+matter-a-response@v2#p1,346,359,30 March 2026,DATE,ok,
+matter-a-response@v2#p1,399,411,TXN-CEDAR-17,REFERENCE_ID,ok,
+matter-a-response@v2#p1,466,479,29 March 2026,DATE,ok,
+matter-a-response@v2#p1,786,797,A-CEDAR-741,REFERENCE_ID,ok,
+matter-a-response@v2#p1,879,892,28 March 2026,DATE,ok,
+matter-a-response@v2#p1,896,909,30 March 2026,DATE,ok,
+matter-b-note@v1#p1,0,15,MALABAR TRADING,ORG,added,company name in the title
+matter-b-note@v1#p1,130,145,Malabar Trading,ORG,fix,"tagger said: Malabar Trading = PERSON; a company, not a person"
+matter-b-note@v1#p1,174,189,Coastal Devices,ORG,ok,
+matter-b-note@v1#p1,209,221,INV-2026-017,REFERENCE_ID,ok,
+matter-b-note@v1#p1,226,237,"INR 480,000",AMOUNT,ok,
+matter-b-note@v1#p1,295,310,Malabar Trading,ORG,fix,"tagger said: Malabar Trading = PERSON; a company, not a person"
+matter-b-note@v1#p1,323,334,"INR 160,000",AMOUNT,ok,
+matter-b-note@v1#p1,347,359,7 April 2026,DATE,ok,
+matter-b-note@v1#p1,364,375,"INR 320,000",AMOUNT,ok,
+matter-b-note@v1#p1,472,483,"INR 210,000",AMOUNT,ok,
+matter-b-note@v1#p1,512,523,B-LOTUS-963,REFERENCE_ID,ok,
+matter-b-response@v1#p1,0,15,COASTAL DEVICES,ORG,fix,tagger said: COASTAL = ORG; only half of the name
+matter-b-response@v1#p1,119,134,Coastal Devices,ORG,ok,
+matter-b-response@v1#p1,147,162,Malabar Trading,ORG,fix,"tagger said: Malabar Trading = PERSON; a company, not a person"
+matter-b-response@v1#p1,182,194,INV-2026-017,REFERENCE_ID,ok,
+matter-b-response@v1#p1,199,210,"INR
+480,000",AMOUNT,ok,
+matter-b-response@v1#p1,216,231,Coastal Devices,ORG,ok,
+matter-b-response@v1#p1,237,248,"INR 160,000",AMOUNT,ok,
+matter-b-response@v1#p1,261,273,7 April 2026,DATE,ok,
+matter-b-response@v1#p1,481,492,B-LOTUS-963,REFERENCE_ID,ok,

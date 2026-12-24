@@ -1,0 +1,5 @@
+{"epoch": 0, "model": "initial", "dev_macro_f1": 0.017}
+{"epoch": 1, "train_loss": 1.4564, "dev_macro_f1": 0.7923, "seconds": 188.5}
+{"epoch": 2, "train_loss": 0.0523, "dev_macro_f1": 0.8532, "seconds": 188.0}
+{"epoch": 3, "train_loss": 0.0089, "dev_macro_f1": 0.8496, "seconds": 201.8}
+{"epoch": 4, "train_loss": 0.0049, "dev_macro_f1": 0.8589, "seconds": 215.2}

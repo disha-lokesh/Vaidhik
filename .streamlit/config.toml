@@ -1,0 +1,81 @@
+# The app's look: colours and fonts. Layout rules are in style.css.
+# To force one appearance, set  base = "light"  or  base = "dark"  under [theme].
+
+[server]
+enableStaticServing = true   # serves the fonts in static/fonts, so nothing loads from the internet
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+font = "Public Sans, -apple-system, Segoe UI, sans-serif"
+headingFont = "Public Sans, -apple-system, Segoe UI, sans-serif"
+baseFontSize = 15
+baseRadius = "3px"
+buttonRadius = "3px"
+showWidgetBorder = true
+headingFontSizes = ["1.85rem", "1.3rem", "1.2rem", "1.05rem", "1rem", "0.95rem"]
+headingFontWeights = [650, 650, 620, 620, 600, 600]
+
+[[theme.fontFaces]]
+family = "Public Sans"
+url = "app/static/fonts/public-sans-latin-wght-normal.woff2"
+weight = "100 900"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Public Sans"
+url = "app/static/fonts/public-sans-latin-wght-italic.woff2"
+weight = "100 900"
+style = "italic"
+
+[[theme.fontFaces]]
+family = "Source Serif"
+url = "app/static/fonts/source-serif-4-latin-wght-normal.woff2"
+weight = "200 900"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Source Serif"
+url = "app/static/fonts/source-serif-4-latin-wght-italic.woff2"
+weight = "200 900"
+style = "italic"
+
+[theme.light]
+primaryColor = "#1F5A48"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F5F3"
+textColor = "#1A2320"
+borderColor = "#D3DBD7"
+linkColor = "#1F5A48"
+dataframeHeaderBackgroundColor = "#F2F5F3"
+blueBackgroundColor = "#EDF2EF"   # neutral notes, not a second accent
+blueTextColor = "#2B3A34"
+
+[theme.dark]
+primaryColor = "#7CC0A5"
+backgroundColor = "#151B19"
+secondaryBackgroundColor = "#1E2623"
+textColor = "#E3E9E6"
+borderColor = "#37423D"
+linkColor = "#7CC0A5"
+dataframeHeaderBackgroundColor = "#1E2623"
+blueBackgroundColor = "#212B27"
+blueTextColor = "#D3DDD8"
+
+[theme.light.sidebar]
+primaryColor = "#A9D6C3"
+backgroundColor = "#17382E"
+secondaryBackgroundColor = "#21483C"
+textColor = "#EAF1EE"
+borderColor = "#3C6153"
+
+[theme.dark.sidebar]
+primaryColor = "#A9D6C3"
+backgroundColor = "#0F211B"
+secondaryBackgroundColor = "#1A332A"
+textColor = "#E3E9E6"
+borderColor = "#2F4A40"

@@ -1,0 +1,184 @@
+[
+  {
+    "query_id": "Q01",
+    "rank": 1,
+    "passage_id": "sc-796c056cd27c4167#0016",
+    "path": [
+      "sc-796c056cd27c4167",
+      "Indian Contract Act s.74"
+    ],
+    "support": [
+      {
+        "relation": "mentions",
+        "passage_id": "sc-796c056cd27c4167#0002",
+        "document_id": "sc-796c056cd27c4167",
+        "start": 2883,
+        "end": 2888,
+        "text": "but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulati"
+      },
+      {
+        "relation": "mentions",
+        "passage_id": "sc-796c056cd27c4167#0016",
+        "document_id": "sc-796c056cd27c4167",
+        "start": 23087,
+        "end": 23097,
+        "text": "Section 74 of the Indian Contract Act deals with the measure of damages in two classes of"
+      }
+    ]
+  },
+  {
+    "query_id": "Q01",
+    "rank": 2,
+    "passage_id": "sc-796c056cd27c4167#0002",
+    "path": [
+      "sc-796c056cd27c4167",
+      "Indian Contract Act s.74"
+    ],
+    "support": [
+      {
+        "relation": "mentions",
+        "passage_id": "sc-796c056cd27c4167#0002",
+        "document_id": "sc-796c056cd27c4167",
+        "start": 2883,
+        "end": 2888,
+        "text": "but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulati"
+      },
+      {
+        "relation": "mentions",
+        "passage_id": "sc-796c056cd27c4167#0002",
+        "document_id": "sc-796c056cd27c4167",
+        "start": 2883,
+        "end": 2888,
+        "text": "but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulati"
+      }
+    ]
+  },
+  {
+    "query_id": "Q01",
+    "rank": 3,
+    "passage_id": "sc-26aa2adfaf277f30#0009",
+    "path": [
+      "sc-26aa2adfaf277f30",
+      "Indian Contract Act s.74"
+    ],
+    "support": [
+      {
+        "relation": "mentions",
+        "passage_id": "sc-26aa2adfaf277f30#0003",
+        "document_id": "sc-26aa2adfaf277f30",
+        "start": 3099,
+        "end": 3109,
+        "text": "due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of"
+      },
+      {
+        "relation": "mentions",
+        "passage_id": "sc-26aa2adfaf277f30#0009",
+        "document_id": "sc-26aa2adfaf277f30",
+        "start": 10897,
+        "end": 10907,
+        "text": "Reliance in support of this contention was placed upon the expression (used in Section 74 of the Contract Act), \"the party complaining of the breach is entitled, whether"
+      }
+    ]
+  },
+  {
+    "query_id": "Q03",
+    "rank": 1,
+    "passage_id": "sc-26aa2adfaf277f30#0009",
+    "path": [
+      "sc-26aa2adfaf277f30",
+      "Indian Contract Act s.74"
+    ],
+    "support": [
+      {
+        "relation": "mentions",
+        "passage_id": "sc-26aa2adfaf277f30#0003",
+        "document_id": "sc-26aa2adfaf277f30",
+        "start": 3099,
+        "end": 3109,
+        "text": "due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of"
+      },
+      {
+        "relation": "mentions",
+        "passage_id": "sc-26aa2adfaf277f30#0009",
+        "document_id": "sc-26aa2adfaf277f30",
+        "start": 10897,
+        "end": 10907,
+        "text": "Reliance in support of this contention was placed upon the expression (used in Section 74 of the Contract Act), \"the party complaining of the breach is entitled, whether"
+      }
+    ]
+  },
+  {
+    "query_id": "Q03",
+    "rank": 2,
+    "passage_id": "sc-2438a5933b0f5db1#0069",
+    "path": [
+      "sc-2438a5933b0f5db1",
+      "Indian Contract Act s.74"
+    ],
+    "support": [
+      {
+        "relation": "mentions",
+        "passage_id": "sc-2438a5933b0f5db1#0036",
+        "document_id": "sc-2438a5933b0f5db1",
+        "start": 48567,
+        "end": 48577,
+        "text": "submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awa"
+      },
+      {
+        "relation": "mentions",
+        "passage_id": "sc-2438a5933b0f5db1#0069",
+        "document_id": "sc-2438a5933b0f5db1",
+        "start": 95108,
+        "end": 95126,
+        "text": "ssible to assess the damages or prove the same. Such situation is taken care by Sections 73 and 74 of the Contract Act and in the present case by specific terms of the contract."
+      }
+    ]
+  },
+  {
+    "query_id": "Q03",
+    "rank": 3,
+    "passage_id": "sc-2438a5933b0f5db1#0061",
+    "path": [
+      "sc-2438a5933b0f5db1",
+      "Indian Contract Act s.74"
+    ],
+    "support": [
+      {
+        "relation": "mentions",
+        "passage_id": "sc-2438a5933b0f5db1#0036",
+        "document_id": "sc-2438a5933b0f5db1",
+        "start": 48567,
+        "end": 48577,
+        "text": "submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awa"
+      },
+      {
+        "relation": "mentions",
+        "passage_id": "sc-2438a5933b0f5db1#0061",
+        "document_id": "sc-2438a5933b0f5db1",
+        "start": 85863,
+        "end": 85880,
+        "text": "not liable to pay compensation. It would be against the specific provisions of Section 73 and 74 of the Indian Contract Act. There was nothing on record that compensation conte"
+      }
+    ]
+  },
+  {
+    "query_id": "Q09",
+    "rank": 1,
+    "passage_id": "statute-contract-extract#0008",
+    "path": [
+      "question",
+      "Indian Contract Act s.74",
+      "statute-contract-extract"
+    ],
+    "support": [
+      {
+        "relation": "set_out_in",
+        "passage_id": "statute-contract-extract#0008",
+        "document_id": "statute-contract-extract",
+        "start": 11960,
+        "end": 12030,
+        "text": "e first, but not the sum of money which B lost by arriving in Sydney too late. 74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has been broken, if a sum is named in the contract as the amo"
+      }
+    ]
+  }
+]

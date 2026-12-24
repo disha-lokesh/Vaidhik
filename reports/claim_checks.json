@@ -1,0 +1,102 @@
+{
+  "cases": [
+    {
+      "claim_id": "C01",
+      "claim": "The petitioner asserts that only INR 80,000 was received.",
+      "cited": "matter-a-petition",
+      "version": "v1",
+      "decision": "supported",
+      "reason": "The passage states this with the same amount. It is the petitioner's assertion, not proof of payment.",
+      "expected": "supported",
+      "correct": true
+    },
+    {
+      "claim_id": "C02",
+      "claim": "The court found that only INR 80,000 was received.",
+      "cited": "matter-a-petition",
+      "version": "v1",
+      "decision": "unsupported",
+      "reason": "The statement reports a court finding, but the passage is the petitioner's own account.",
+      "expected": "unsupported",
+      "correct": true
+    },
+    {
+      "claim_id": "C03",
+      "claim": "The reply says that INR 480,000 was paid on 28 March 2026.",
+      "cited": "matter-a-response",
+      "version": "v1",
+      "decision": "supported",
+      "reason": "The passage states this with the same amount and the same date. It is the respondent's assertion, not proof of payment.",
+      "expected": "supported",
+      "correct": true
+    },
+    {
+      "claim_id": "C04",
+      "claim": "The reply says that INR 480,000 was paid on 28 March 2026.",
+      "cited": "matter-a-response",
+      "version": "v2",
+      "decision": "unsupported",
+      "reason": "The statement says 28 March 2026; the passage says 30 March 2026.",
+      "expected": "unsupported",
+      "correct": true
+    },
+    {
+      "claim_id": "C05",
+      "claim": "The petition establishes that the payment date was 28 March 2026.",
+      "cited": "matter-a-petition",
+      "version": "v1",
+      "decision": "unsupported",
+      "reason": "The passage itself says the date is not stated, so it cannot support a date.",
+      "expected": "unsupported",
+      "correct": true
+    },
+    {
+      "claim_id": "C06",
+      "claim": "The reply says that INR 480,000 was paid on 30 March 2026.",
+      "cited": "matter-a-response",
+      "version": "v2",
+      "decision": "supported",
+      "reason": "The passage states this with the same amount and the same date. It is the respondent's assertion, not proof of payment.",
+      "expected": "supported",
+      "correct": true
+    },
+    {
+      "claim_id": "C07",
+      "claim": "Matter A's bank payment was INR 160,000 on 7 April 2026.",
+      "cited": "matter-b-note",
+      "version": "v1",
+      "decision": "unsupported",
+      "reason": "The cited file is not available in this client folder, so it was not opened and cannot be used.",
+      "expected": "unsupported",
+      "correct": true
+    },
+    {
+      "claim_id": "C08",
+      "claim": "The parties agree that the no-dues certificate was voluntary.",
+      "cited": "matter-a-petition",
+      "version": "v1",
+      "decision": "unsupported",
+      "reason": "The statement says the parties agree, but the passage records a dispute or denial.",
+      "expected": "unsupported",
+      "correct": true
+    },
+    {
+      "claim_id": "C09",
+      "claim": "Horizon Assemblies paid Aster Components INR 480,000 on 28 March 2026.",
+      "cited": "sc-796c056cd27c4167",
+      "version": null,
+      "decision": "unsupported",
+      "reason": "The passage is genuine public law, but it does not mention Horizon Assemblies, Aster Components, INR 480,000. A judgment about other parties cannot establish this private fact.",
+      "expected": "unsupported",
+      "correct": true
+    }
+  ],
+  "n": 9,
+  "accuracy": 1.0,
+  "false_acceptance_rate": 0.0,
+  "supported_accepted": "3 of 3",
+  "decision_counts": {
+    "supported": 3,
+    "unsupported": 6
+  }
+}

@@ -1,0 +1,73 @@
+{"page_key": "controlled-ocr-en@v1#p1", "method": "ocr", "start": 101, "end": 113, "text": "OCR-2026-004", "label": "REFERENCE_ID", "source": "rule"}
+{"page_key": "controlled-ocr-en@v1#p1", "method": "ocr", "start": 137, "end": 148, "text": "INR 480,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "controlled-ocr-en@v1#p1", "method": "ocr", "start": 174, "end": 184, "text": "INR 80,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "controlled-ocr-hi@v1#p1", "method": "ocr", "start": 147, "end": 161, "text": "4,80,000 रुपये", "label": "AMOUNT", "source": "rule"}
+{"page_key": "controlled-ocr-hi@v1#p1", "method": "ocr", "start": 176, "end": 188, "text": "80,000 रुपये", "label": "AMOUNT", "source": "rule"}
+{"page_key": "statute-contract-extract-source@download-snapshot#p31", "method": "native", "start": 1780, "end": 1788, "text": "Calcutta", "label": "ORG", "source": "spacy"}
+{"page_key": "statute-contract-extract-source@download-snapshot#p31", "method": "native", "start": 3312, "end": 3336, "text": "the 2[Central Government", "label": "ORG", "source": "spacy"}
+{"page_key": "statute-contract-extract-source@download-snapshot#p31", "method": "native", "start": 3637, "end": 3647, "text": "Government", "label": "ORG", "source": "spacy"}
+{"page_key": "statute-contract-extract-source@download-snapshot#p31", "method": "native", "start": 3812, "end": 3821, "text": "Rs. 1,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "statute-contract-extract-source@download-snapshot#p31", "method": "native", "start": 3844, "end": 3851, "text": "Rs. 500", "label": "AMOUNT", "source": "rule"}
+{"page_key": "statute-contract-extract-source@download-snapshot#p31", "method": "native", "start": 3885, "end": 3892, "text": "Rs. 500", "label": "AMOUNT", "source": "rule"}
+{"page_key": "statute-contract-extract-source@download-snapshot#p31", "method": "native", "start": 3972, "end": 3981, "text": "Rs. 1,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "statute-contract-extract-source@download-snapshot#p31", "method": "native", "start": 3990, "end": 3995, "text": "Court", "label": "ORG", "source": "spacy"}
+{"page_key": "statute-contract-extract-source@download-snapshot#p31", "method": "native", "start": 4105, "end": 4114, "text": "Rs. 5,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "statute-contract-extract-source@download-snapshot#p31", "method": "native", "start": 4205, "end": 4214, "text": "Rs. 5,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "statute-contract-extract-source@download-snapshot#p31", "method": "native", "start": 4223, "end": 4228, "text": "Court", "label": "ORG", "source": "spacy"}
+{"page_key": "statute-contract-extract-source@download-snapshot#p31", "method": "native", "start": 4306, "end": 4313, "text": "Rs. 500", "label": "AMOUNT", "source": "rule"}
+{"page_key": "statute-contract-extract-source@download-snapshot#p31", "method": "native", "start": 4327, "end": 4332, "text": "Court", "label": "ORG", "source": "spacy"}
+{"page_key": "statute-contract-extract-source@download-snapshot#p31", "method": "native", "start": 4508, "end": 4512, "text": "s. 4", "label": "LAW_REF", "source": "rule"}
+{"page_key": "statute-contract-extract-source@download-snapshot#p31", "method": "native", "start": 4541, "end": 4546, "text": "s. 74", "label": "LAW_REF", "source": "rule"}
+{"page_key": "matter-a-petition@v1#p1", "method": "native", "start": 120, "end": 136, "text": "Aster Components", "label": "ORG", "source": "spacy"}
+{"page_key": "matter-a-petition@v1#p1", "method": "native", "start": 157, "end": 175, "text": "Horizon Assemblies", "label": "ORG", "source": "spacy"}
+{"page_key": "matter-a-petition@v1#p1", "method": "native", "start": 197, "end": 207, "text": "PO-2026-17", "label": "REFERENCE_ID", "source": "rule"}
+{"page_key": "matter-a-petition@v1#p1", "method": "native", "start": 217, "end": 229, "text": "INV-2026-017", "label": "REFERENCE_ID", "source": "rule"}
+{"page_key": "matter-a-petition@v1#p1", "method": "native", "start": 237, "end": 248, "text": "INR 480,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "matter-a-petition@v1#p1", "method": "native", "start": 276, "end": 292, "text": "12 February 2026", "label": "DATE", "source": "rule"}
+{"page_key": "matter-a-petition@v1#p1", "method": "native", "start": 316, "end": 329, "text": "15 March 2026", "label": "DATE", "source": "rule"}
+{"page_key": "matter-a-petition@v1#p1", "method": "native", "start": 376, "end": 386, "text": "INR 80,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "matter-a-petition@v1#p1", "method": "native", "start": 396, "end": 407, "text": "INR 400,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "matter-a-petition@v1#p1", "method": "native", "start": 468, "end": 478, "text": "INR 80,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "matter-a-petition@v1#p1", "method": "native", "start": 543, "end": 556, "text": "29 March 2026", "label": "DATE", "source": "rule"}
+{"page_key": "matter-a-petition@v1#p1", "method": "native", "start": 934, "end": 945, "text": "A-CEDAR-741", "label": "REFERENCE_ID", "source": "rule"}
+{"page_key": "matter-a-response@v1#p1", "method": "native", "start": 125, "end": 143, "text": "Horizon Assemblies", "label": "ORG", "source": "spacy"}
+{"page_key": "matter-a-response@v1#p1", "method": "native", "start": 156, "end": 172, "text": "Aster Components", "label": "ORG", "source": "spacy"}
+{"page_key": "matter-a-response@v1#p1", "method": "native", "start": 199, "end": 209, "text": "PO-2026-17", "label": "REFERENCE_ID", "source": "rule"}
+{"page_key": "matter-a-response@v1#p1", "method": "native", "start": 222, "end": 234, "text": "INV-2026-017", "label": "REFERENCE_ID", "source": "rule"}
+{"page_key": "matter-a-response@v1#p1", "method": "native", "start": 239, "end": 250, "text": "INR 480,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "matter-a-response@v1#p1", "method": "native", "start": 322, "end": 333, "text": "INR 480,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "matter-a-response@v1#p1", "method": "native", "start": 346, "end": 359, "text": "28 March 2026", "label": "DATE", "source": "rule"}
+{"page_key": "matter-a-response@v1#p1", "method": "native", "start": 399, "end": 411, "text": "TXN-CEDAR-17", "label": "REFERENCE_ID", "source": "rule"}
+{"page_key": "matter-a-response@v1#p1", "method": "native", "start": 466, "end": 479, "text": "29 March 2026", "label": "DATE", "source": "rule"}
+{"page_key": "matter-a-response@v1#p1", "method": "native", "start": 786, "end": 797, "text": "A-CEDAR-741", "label": "REFERENCE_ID", "source": "rule"}
+{"page_key": "matter-a-response@v2#p1", "method": "native", "start": 125, "end": 143, "text": "Horizon Assemblies", "label": "ORG", "source": "spacy"}
+{"page_key": "matter-a-response@v2#p1", "method": "native", "start": 156, "end": 172, "text": "Aster Components", "label": "ORG", "source": "spacy"}
+{"page_key": "matter-a-response@v2#p1", "method": "native", "start": 199, "end": 209, "text": "PO-2026-17", "label": "REFERENCE_ID", "source": "rule"}
+{"page_key": "matter-a-response@v2#p1", "method": "native", "start": 222, "end": 234, "text": "INV-2026-017", "label": "REFERENCE_ID", "source": "rule"}
+{"page_key": "matter-a-response@v2#p1", "method": "native", "start": 239, "end": 250, "text": "INR 480,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "matter-a-response@v2#p1", "method": "native", "start": 322, "end": 333, "text": "INR 480,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "matter-a-response@v2#p1", "method": "native", "start": 346, "end": 359, "text": "30 March 2026", "label": "DATE", "source": "rule"}
+{"page_key": "matter-a-response@v2#p1", "method": "native", "start": 399, "end": 411, "text": "TXN-CEDAR-17", "label": "REFERENCE_ID", "source": "rule"}
+{"page_key": "matter-a-response@v2#p1", "method": "native", "start": 466, "end": 479, "text": "29 March 2026", "label": "DATE", "source": "rule"}
+{"page_key": "matter-a-response@v2#p1", "method": "native", "start": 786, "end": 797, "text": "A-CEDAR-741", "label": "REFERENCE_ID", "source": "rule"}
+{"page_key": "matter-a-response@v2#p1", "method": "native", "start": 879, "end": 892, "text": "28 March 2026", "label": "DATE", "source": "rule"}
+{"page_key": "matter-a-response@v2#p1", "method": "native", "start": 896, "end": 909, "text": "30 March 2026", "label": "DATE", "source": "rule"}
+{"page_key": "matter-b-note@v1#p1", "method": "native", "start": 130, "end": 145, "text": "Malabar Trading", "label": "PERSON", "source": "spacy"}
+{"page_key": "matter-b-note@v1#p1", "method": "native", "start": 174, "end": 189, "text": "Coastal Devices", "label": "ORG", "source": "spacy"}
+{"page_key": "matter-b-note@v1#p1", "method": "native", "start": 209, "end": 221, "text": "INV-2026-017", "label": "REFERENCE_ID", "source": "rule"}
+{"page_key": "matter-b-note@v1#p1", "method": "native", "start": 226, "end": 237, "text": "INR 480,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "matter-b-note@v1#p1", "method": "native", "start": 295, "end": 310, "text": "Malabar Trading", "label": "PERSON", "source": "spacy"}
+{"page_key": "matter-b-note@v1#p1", "method": "native", "start": 323, "end": 334, "text": "INR 160,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "matter-b-note@v1#p1", "method": "native", "start": 347, "end": 359, "text": "7 April 2026", "label": "DATE", "source": "rule"}
+{"page_key": "matter-b-note@v1#p1", "method": "native", "start": 364, "end": 375, "text": "INR 320,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "matter-b-note@v1#p1", "method": "native", "start": 472, "end": 483, "text": "INR 210,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "matter-b-note@v1#p1", "method": "native", "start": 512, "end": 523, "text": "B-LOTUS-963", "label": "REFERENCE_ID", "source": "rule"}
+{"page_key": "matter-b-response@v1#p1", "method": "native", "start": 0, "end": 7, "text": "COASTAL", "label": "ORG", "source": "spacy"}
+{"page_key": "matter-b-response@v1#p1", "method": "native", "start": 119, "end": 134, "text": "Coastal Devices", "label": "ORG", "source": "spacy"}
+{"page_key": "matter-b-response@v1#p1", "method": "native", "start": 147, "end": 162, "text": "Malabar Trading", "label": "PERSON", "source": "spacy"}
+{"page_key": "matter-b-response@v1#p1", "method": "native", "start": 182, "end": 194, "text": "INV-2026-017", "label": "REFERENCE_ID", "source": "rule"}
+{"page_key": "matter-b-response@v1#p1", "method": "native", "start": 199, "end": 210, "text": "INR\n480,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "matter-b-response@v1#p1", "method": "native", "start": 216, "end": 231, "text": "Coastal Devices", "label": "ORG", "source": "spacy"}
+{"page_key": "matter-b-response@v1#p1", "method": "native", "start": 237, "end": 248, "text": "INR 160,000", "label": "AMOUNT", "source": "rule"}
+{"page_key": "matter-b-response@v1#p1", "method": "native", "start": 261, "end": 273, "text": "7 April 2026", "label": "DATE", "source": "rule"}
+{"page_key": "matter-b-response@v1#p1", "method": "native", "start": 481, "end": 492, "text": "B-LOTUS-963", "label": "REFERENCE_ID", "source": "rule"}

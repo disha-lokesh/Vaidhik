@@ -1,0 +1,32 @@
+{
+  "configuration": "Hybrid top 20 + preferred reranker, 10 public cases, 244 records, 1,000,000 words",
+  "machine": "arm64 Darwin, 10 cores, CPU only",
+  "repeats": 3,
+  "requests_per_version": 30,
+  "cache": "none between requests",
+  "table": [
+    {
+      "version": "before",
+      "recall@5": 0.7,
+      "mrr@5": 0.48,
+      "median_ms": 343,
+      "mean_ms": 351,
+      "max_ms": 434,
+      "hybrid_only_median_ms": 23,
+      "peak_rss_mib": 1460
+    },
+    {
+      "version": "after",
+      "recall@5": 0.7,
+      "mrr@5": 0.48,
+      "median_ms": 300,
+      "mean_ms": 298,
+      "max_ms": 344,
+      "hybrid_only_median_ms": 26,
+      "peak_rss_mib": 1203
+    }
+  ],
+  "median_time_saved": 0.126,
+  "same_order": "10 of 10 questions",
+  "decision": "keep the change"
+}

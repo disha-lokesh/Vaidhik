@@ -1,0 +1,200 @@
+{
+  "settings": {
+    "base_model": "distilroberta-base",
+    "seed": 13,
+    "lr": 3e-05,
+    "epochs_run": 4,
+    "best_epoch": 4,
+    "dev_macro_f1": 0.8589,
+    "batch": 16,
+    "max_length": 192,
+    "device": "cpu",
+    "context": "2 spans before, 2 after, with speakers",
+    "loss": "cross-entropy weighted by 1/sqrt(class count)",
+    "weights_sha256": "c9625b2fcb764b56f9dd9ffb6b7445ef94eb62ebe7193953aa210058c1a00a2c"
+  },
+  "public_eval": {
+    "initial": {
+      "macro_f1": 0.0196,
+      "accuracy": 0.1335,
+      "spans": 337,
+      "per_class": {
+        "OTHER": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "reference_spans": 34,
+          "predicted_spans": 0
+        },
+        "FACT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "reference_spans": 41,
+          "predicted_spans": 0
+        },
+        "LEGAL_REFERENCE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "reference_spans": 16,
+          "predicted_spans": 0
+        },
+        "LEGAL_INTERPRETATION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "reference_spans": 13,
+          "predicted_spans": 0
+        },
+        "DOCUMENT_STATUS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "reference_spans": 16,
+          "predicted_spans": 0
+        },
+        "ACTION_ITEM": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "reference_spans": 58,
+          "predicted_spans": 0
+        },
+        "DECISION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "reference_spans": 37,
+          "predicted_spans": 0
+        },
+        "RECOMMENDATION": {
+          "precision": 0.1335,
+          "recall": 1.0,
+          "f1": 0.2356,
+          "reference_spans": 45,
+          "predicted_spans": 337
+        },
+        "OPEN_QUESTION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "reference_spans": 24,
+          "predicted_spans": 0
+        },
+        "RISK": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "reference_spans": 14,
+          "predicted_spans": 0
+        },
+        "SCHEDULED_EVENT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "reference_spans": 16,
+          "predicted_spans": 0
+        },
+        "DEADLINE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "reference_spans": 23,
+          "predicted_spans": 0
+        }
+      }
+    },
+    "fine_tuned": {
+      "macro_f1": 0.8335,
+      "accuracy": 0.8249,
+      "spans": 337,
+      "per_class": {
+        "OTHER": {
+          "precision": 0.675,
+          "recall": 0.7941,
+          "f1": 0.7297,
+          "reference_spans": 34,
+          "predicted_spans": 40
+        },
+        "FACT": {
+          "precision": 0.6444,
+          "recall": 0.7073,
+          "f1": 0.6744,
+          "reference_spans": 41,
+          "predicted_spans": 45
+        },
+        "LEGAL_REFERENCE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "reference_spans": 16,
+          "predicted_spans": 16
+        },
+        "LEGAL_INTERPRETATION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "reference_spans": 13,
+          "predicted_spans": 13
+        },
+        "DOCUMENT_STATUS": {
+          "precision": 0.4545,
+          "recall": 0.3125,
+          "f1": 0.3704,
+          "reference_spans": 16,
+          "predicted_spans": 11
+        },
+        "ACTION_ITEM": {
+          "precision": 0.9636,
+          "recall": 0.9138,
+          "f1": 0.9381,
+          "reference_spans": 58,
+          "predicted_spans": 55
+        },
+        "DECISION": {
+          "precision": 0.75,
+          "recall": 0.5676,
+          "f1": 0.6462,
+          "reference_spans": 37,
+          "predicted_spans": 28
+        },
+        "RECOMMENDATION": {
+          "precision": 0.7959,
+          "recall": 0.8667,
+          "f1": 0.8298,
+          "reference_spans": 45,
+          "predicted_spans": 49
+        },
+        "OPEN_QUESTION": {
+          "precision": 0.9583,
+          "recall": 0.9583,
+          "f1": 0.9583,
+          "reference_spans": 24,
+          "predicted_spans": 24
+        },
+        "RISK": {
+          "precision": 0.8667,
+          "recall": 0.9286,
+          "f1": 0.8966,
+          "reference_spans": 14,
+          "predicted_spans": 15
+        },
+        "SCHEDULED_EVENT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "reference_spans": 16,
+          "predicted_spans": 16
+        },
+        "DEADLINE": {
+          "precision": 0.92,
+          "recall": 1.0,
+          "f1": 0.9583,
+          "reference_spans": 23,
+          "predicted_spans": 25
+        }
+      }
+    }
+  }
+}

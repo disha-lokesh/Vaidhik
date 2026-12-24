@@ -1,0 +1,190 @@
+{
+  "normalisation": {
+    "cer_exact_nfc": "Unicode NFC only; Levenshtein distance over code points / reference length",
+    "cer_whitespace_normalised": "NFC, every whitespace run replaced by one space, ends stripped"
+  },
+  "pages": [
+    {
+      "path": "data/raw_pdfs/statute_contract_source_hi.pdf",
+      "page": 2,
+      "language": "hi",
+      "native_quality": {
+        "visible_chars": 2294,
+        "devanagari_words": 591,
+        "malformed_hindi_rate": 0.1912,
+        "bad_glyphs": 0,
+        "use_native": false,
+        "reasons": [
+          "39 Hindi words start with a vowel sign and 74 viramas are split by a space (19.1% of 591 words): legacy font mapping"
+        ]
+      },
+      "ocr_quality": {
+        "visible_chars": 2275,
+        "devanagari_words": 529,
+        "malformed_hindi_rate": 0.0,
+        "bad_glyphs": 0,
+        "use_native": true,
+        "reasons": []
+      },
+      "ocr_lang": "hin",
+      "dpi": 300,
+      "ocr_words": 529,
+      "ocr_mean_word_conf": 93.3,
+      "side_by_side_first_lines": {
+        "native": [
+          "2 ",
+          "(छ) िह करार जो विवित: प्रितणिीय ि हो, िून् य कहलाता है;   ",
+          "(ज) िह करार, जो विवित: प्रितणिीय हो, संविदा है;   ",
+          "(झ) िह करार, जो उसके पिकारों में से एक या अविक के विकल् प पर तो विवि द्वारा प्रितणिीय हो, ककंतु अन् य ",
+          "पिकार या पिकारों के विकल् प पर िहीं, िून् यकरर्ीय संविदा है;   ",
+          "(ञ) जो संविदा विवित: प्रितणिीय िहीं रह जाती िह तब िून् य हो जाती है जब िह प्रितणिीय िहीं रह जाती ।   "
+        ],
+        "ocr": [
+          "(छ) वह करार जो विधित: प्रवर्तनीय न हो, शून्य कहलाता है;",
+          "(ज) वह करार, जो विधित: प्रवर्तनीय हो, संविदा है;",
+          "(झ) वह करार, जो उसके पक्षकारों में से एक या अधिक के विकल्प पर तो विधि द्वारा प्रवर्तनीय हो, किंतु अन्य",
+          "पक्षकार या पक्षकारों के विकल्प पर नहीं, शून्यकरणीय संविदा है;",
+          "(ज) जो संविदा विधित: प्रवर्तनीय नहीं रह जाती वह तब शून्य हो जाती है जब वह प्रवर्तनीय नहीं रह जाती ।",
+          "अध्याय"
+        ]
+      },
+      "meaning_guard_native_vs_ocr": {
+        "ok": false,
+        "reference_tokens": {
+          "amounts": [],
+          "dates": [],
+          "negations": 9
+        },
+        "candidate_tokens": {
+          "amounts": [],
+          "dates": [],
+          "negations": 0
+        },
+        "issues": [
+          {
+            "field": "negations",
+            "reference": 9,
+            "candidate": 0
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/raw_pdfs/controlled_ocr_en_scan.pdf",
+      "page": 1,
+      "language": "en",
+      "native_quality": {
+        "visible_chars": 0,
+        "devanagari_words": 0,
+        "malformed_hindi_rate": 0.0,
+        "bad_glyphs": 0,
+        "use_native": false,
+        "reasons": [
+          "only 0 visible characters: page is an image"
+        ]
+      },
+      "ocr_quality": {
+        "visible_chars": 269,
+        "devanagari_words": 0,
+        "malformed_hindi_rate": 0.0,
+        "bad_glyphs": 0,
+        "use_native": true,
+        "reasons": []
+      },
+      "ocr_lang": "eng",
+      "dpi": 300,
+      "ocr_words": 50,
+      "ocr_mean_word_conf": 96.1,
+      "cer": {
+        "cer_exact_nfc": 0.0094,
+        "cer_whitespace_normalised": 0.0,
+        "ref_chars": 318
+      },
+      "meaning_guard_vs_reference": {
+        "ok": true,
+        "reference_tokens": {
+          "amounts": [
+            2026,
+            80000,
+            480000
+          ],
+          "dates": [],
+          "negations": 3
+        },
+        "candidate_tokens": {
+          "amounts": [
+            2026,
+            80000,
+            480000
+          ],
+          "dates": [],
+          "negations": 3
+        },
+        "issues": []
+      }
+    },
+    {
+      "path": "data/raw_pdfs/controlled_ocr_hi_scan.pdf",
+      "page": 1,
+      "language": "hi",
+      "native_quality": {
+        "visible_chars": 0,
+        "devanagari_words": 0,
+        "malformed_hindi_rate": 0.0,
+        "bad_glyphs": 0,
+        "use_native": false,
+        "reasons": [
+          "only 0 visible characters: page is an image"
+        ]
+      },
+      "ocr_quality": {
+        "visible_chars": 253,
+        "devanagari_words": 55,
+        "malformed_hindi_rate": 0.0,
+        "bad_glyphs": 0,
+        "use_native": true,
+        "reasons": []
+      },
+      "ocr_lang": "hin",
+      "dpi": 300,
+      "ocr_words": 56,
+      "ocr_mean_word_conf": 94.2,
+      "cer": {
+        "cer_exact_nfc": 0.0195,
+        "cer_whitespace_normalised": 0.013,
+        "ref_chars": 307
+      },
+      "meaning_guard_vs_reference": {
+        "ok": false,
+        "reference_tokens": {
+          "amounts": [
+            2026,
+            80000,
+            480000
+          ],
+          "dates": [],
+          "negations": 10
+        },
+        "candidate_tokens": {
+          "amounts": [
+            2,
+            2026,
+            80000,
+            480000
+          ],
+          "dates": [],
+          "negations": 10
+        },
+        "issues": [
+          {
+            "field": "amounts",
+            "missing": [],
+            "unexpected": [
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

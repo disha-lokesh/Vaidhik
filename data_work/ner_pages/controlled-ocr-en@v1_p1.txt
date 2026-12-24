@@ -1,0 +1,8 @@
+SYNTHETIC OCR EXERCISE
+
+This is a controlled assessment page, not a court record.
+Invoice reference: OCR-2026-004. Total invoice amount: INR 480,000.
+The amount received was INR 80,000. The invoice has NOT been fully paid.
+
+The payment date is not recorded. Preserve the negation and the amounts when cleaning this
+page.

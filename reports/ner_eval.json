@@ -1,0 +1,78 @@
+{
+  "overall": {
+    "precision": 0.863,
+    "recall": 0.7975,
+    "f1": 0.8289,
+    "tp": 63,
+    "predicted": 73,
+    "gold": 79
+  },
+  "per_label": {
+    "PERSON": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "predicted": 3,
+      "gold": 0
+    },
+    "ORG": {
+      "precision": 0.5625,
+      "recall": 0.4286,
+      "f1": 0.4865,
+      "tp": 9,
+      "predicted": 16,
+      "gold": 21
+    },
+    "DATE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 11,
+      "predicted": 11,
+      "gold": 11
+    },
+    "AMOUNT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 25,
+      "predicted": 25,
+      "gold": 25
+    },
+    "LAW_REF": {
+      "precision": 1.0,
+      "recall": 0.4,
+      "f1": 0.5714,
+      "tp": 2,
+      "predicted": 2,
+      "gold": 5
+    },
+    "REFERENCE_ID": {
+      "precision": 1.0,
+      "recall": 0.9412,
+      "f1": 0.9697,
+      "tp": 16,
+      "predicted": 16,
+      "gold": 17
+    }
+  },
+  "boundary_errors": 2,
+  "false_positives_by_label": {
+    "ORG": 7,
+    "PERSON": 3
+  },
+  "missed_by_label": {
+    "ORG": 12,
+    "REFERENCE_ID": 1,
+    "LAW_REF": 3
+  },
+  "sample": {
+    "pages": 8,
+    "gold_entities": 79,
+    "rows_marked_wrong": 5,
+    "rows_added": 11,
+    "unchecked_rows_ignored": 0
+  },
+  "matching_rule": "exact start, end and label on the page text used (OCR where native was rejected)"
+}

@@ -1,0 +1,19 @@
+{"run": "untrained base model", "val_mrr@5": 1.0, "val_loss": 0.009}
+{"run": "val-hard-1e-05", "negatives": "hard", "lr": 1e-05, "epoch": 1, "questions": 11, "pairs": 44, "train_loss": 0.1174, "seconds": 7.7, "val_mrr@5": 1.0, "val_loss": 0.0087}
+{"run": "val-hard-1e-05", "negatives": "hard", "lr": 1e-05, "epoch": 2, "questions": 11, "pairs": 44, "train_loss": 0.049, "seconds": 7.3, "val_mrr@5": 1.0, "val_loss": 0.0079}
+{"run": "val-hard-1e-05", "negatives": "hard", "lr": 1e-05, "epoch": 3, "questions": 11, "pairs": 44, "train_loss": 0.0027, "seconds": 7.4, "val_mrr@5": 1.0, "val_loss": 0.0078}
+{"run": "val-hard-1e-05", "negatives": "hard", "lr": 1e-05, "epoch": 4, "questions": 11, "pairs": 44, "train_loss": 0.0214, "seconds": 7.4, "val_mrr@5": 1.0, "val_loss": 0.01}
+{"run": "val-hard-3e-05", "negatives": "hard", "lr": 3e-05, "epoch": 1, "questions": 11, "pairs": 44, "train_loss": 0.1415, "seconds": 7.5, "val_mrr@5": 1.0, "val_loss": 0.008}
+{"run": "val-hard-3e-05", "negatives": "hard", "lr": 3e-05, "epoch": 2, "questions": 11, "pairs": 44, "train_loss": 0.0132, "seconds": 7.4, "val_mrr@5": 1.0, "val_loss": 0.008}
+{"run": "val-hard-3e-05", "negatives": "hard", "lr": 3e-05, "epoch": 3, "questions": 11, "pairs": 44, "train_loss": 0.0001, "seconds": 7.4, "val_mrr@5": 1.0, "val_loss": 0.0076}
+{"run": "val-hard-3e-05", "negatives": "hard", "lr": 3e-05, "epoch": 4, "questions": 11, "pairs": 44, "train_loss": 0.0009, "seconds": 7.4, "val_mrr@5": 1.0, "val_loss": 0.0149}
+{"run": "val-easy-1e-05", "negatives": "easy", "lr": 1e-05, "epoch": 1, "questions": 11, "pairs": 45, "train_loss": 0.0001, "seconds": 7.3, "val_mrr@5": 1.0, "val_loss": 0.0202}
+{"run": "val-easy-1e-05", "negatives": "easy", "lr": 1e-05, "epoch": 2, "questions": 11, "pairs": 45, "train_loss": 0.0001, "seconds": 7.2, "val_mrr@5": 1.0, "val_loss": 0.0328}
+{"run": "val-easy-1e-05", "negatives": "easy", "lr": 1e-05, "epoch": 3, "questions": 11, "pairs": 45, "train_loss": 0.0, "seconds": 7.2, "val_mrr@5": 1.0, "val_loss": 0.035}
+{"run": "val-easy-1e-05", "negatives": "easy", "lr": 1e-05, "epoch": 4, "questions": 11, "pairs": 45, "train_loss": 0.0, "seconds": 7.3, "val_mrr@5": 1.0, "val_loss": 0.0259}
+{"run": "val-easy-3e-05", "negatives": "easy", "lr": 3e-05, "epoch": 1, "questions": 11, "pairs": 45, "train_loss": 0.0, "seconds": 7.2, "val_mrr@5": 1.0, "val_loss": 0.0426}
+{"run": "val-easy-3e-05", "negatives": "easy", "lr": 3e-05, "epoch": 2, "questions": 11, "pairs": 45, "train_loss": 0.0, "seconds": 7.2, "val_mrr@5": 1.0, "val_loss": 0.0516}
+{"run": "val-easy-3e-05", "negatives": "easy", "lr": 3e-05, "epoch": 3, "questions": 11, "pairs": 45, "train_loss": 0.0, "seconds": 7.2, "val_mrr@5": 1.0, "val_loss": 0.033}
+{"run": "val-easy-3e-05", "negatives": "easy", "lr": 3e-05, "epoch": 4, "questions": 11, "pairs": 45, "train_loss": 0.0, "seconds": 7.1, "val_mrr@5": 1.0, "val_loss": 0.0248}
+{"run": "final-hard", "negatives": "hard", "lr": 1e-05, "epoch": 1, "questions": 15, "pairs": 60, "train_loss": 0.0903, "seconds": 9.8}
+{"run": "final-easy", "negatives": "easy", "lr": 1e-05, "epoch": 1, "questions": 15, "pairs": 61, "train_loss": 0.0001, "seconds": 10.2}

@@ -1,0 +1,9 @@
+query_id,method,graph,recall@5,mrr@5,first_match_rank,graph_passages_in_top5
+Q01,hybrid,off,1.0,1.0,1,0
+Q01,hybrid,on,1.0,1.0,1,3
+Q03,hybrid,off,0.0,0.0,15,0
+Q03,hybrid,on,1.0,0.3333,3,3
+Q09,hybrid,off,1.0,1.0,1,0
+Q09,hybrid,on,1.0,1.0,1,1
+MEAN,hybrid,off,0.6667,0.6667,,
+MEAN,hybrid,on,1.0,0.7778,,
