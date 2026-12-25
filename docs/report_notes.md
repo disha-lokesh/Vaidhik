@@ -8,7 +8,6 @@ puts them in the PDF and warns about any that are still empty. Lines starting wi
 
 For Q03, which asks about agreed damages when loss is hard to prove, keyword search ranked the right passage 1st, but hybrid ranked it 15th. Meaning search missed it, and hybrid favours passages that both searches find.
 
-Why because meaning search missed it and hybrid favours passages that both searches find.
 
 
 ## reranker
@@ -34,7 +33,7 @@ An earlier turn said that "There is also a signature problem on the authorizatio
 > Name one entity the tagger got wrong and what kind of error it was (reports/ner_eval.json).
 
 Dates and amounts were perfect (F1 1.00) but Organisations were weak (0.49).
-Malabar Trading, a company, was labelled PERSON all 3 times, so its a label error.
+Malabar Trading, a company, was labelled PERSON all 3 times, which is a label error.
 "COASTAL" instead of "COASTAL DEVICES" is a boundary error.
 
 ## speed
