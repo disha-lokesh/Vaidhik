@@ -1,0 +1,755 @@
+[
+  {
+    "run": 1,
+    "prediction": "I think weight 9 will be best because we need to weigh keyword search a little more than meaning search to have better hybrid results.. while yet not completely diminishing the value of meaning search",
+    "prediction_written_at": "2026-12-26T00:44:34+05:30",
+    "weights_tried": [
+      1.0,
+      4.0,
+      7.0,
+      9.0,
+      15.0
+    ],
+    "rule": "highest training MRR@5, then Recall@5, then smallest weight",
+    "chosen_keyword_weight": 1.0,
+    "training": {
+      "keyword only": {
+        "mean_recall@5": 0.7444,
+        "mean_mrr@5": 0.6222,
+        "questions": {
+          "R01": {
+            "recall@5": 0.5,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R02": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R03": {
+            "recall@5": 0.5,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R04": {
+            "recall@5": 0.6666666666666666,
+            "mrr@5": 0.25,
+            "first_rank": 4
+          },
+          "R05": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R06": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R07": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R08": {
+            "recall@5": 0.5,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R09": {
+            "recall@5": 0.5,
+            "mrr@5": 0.25,
+            "first_rank": 4
+          },
+          "R10": {
+            "recall@5": 0.5,
+            "mrr@5": 0.3333333333333333,
+            "first_rank": 3
+          },
+          "R11": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R12": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R13": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 11
+          },
+          "R14": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R15": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          }
+        }
+      },
+      "meaning only": {
+        "mean_recall@5": 0.7111,
+        "mean_mrr@5": 0.6778,
+        "questions": {
+          "R01": {
+            "recall@5": 0.5,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R02": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R03": {
+            "recall@5": 0.5,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R04": {
+            "recall@5": 0.6666666666666666,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R05": {
+            "recall@5": 0.5,
+            "mrr@5": 0.3333333333333333,
+            "first_rank": 3
+          },
+          "R06": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R07": {
+            "recall@5": 1.0,
+            "mrr@5": 0.3333333333333333,
+            "first_rank": 3
+          },
+          "R08": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R09": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R10": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 17
+          },
+          "R11": {
+            "recall@5": 0.5,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R12": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R13": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R14": {
+            "recall@5": 0.5,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R15": {
+            "recall@5": 0.5,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          }
+        }
+      },
+      "1.0": {
+        "mean_recall@5": 0.7778,
+        "mean_mrr@5": 0.7,
+        "questions": {
+          "R01": {
+            "recall@5": 0.5,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R02": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R03": {
+            "recall@5": 0.5,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R04": {
+            "recall@5": 0.6666666666666666,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R05": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R06": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R07": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R08": {
+            "recall@5": 1.0,
+            "mrr@5": 0.3333333333333333,
+            "first_rank": 3
+          },
+          "R09": {
+            "recall@5": 0.5,
+            "mrr@5": 0.3333333333333333,
+            "first_rank": 3
+          },
+          "R10": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 13
+          },
+          "R11": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R12": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R13": {
+            "recall@5": 1.0,
+            "mrr@5": 0.3333333333333333,
+            "first_rank": 3
+          },
+          "R14": {
+            "recall@5": 0.5,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R15": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          }
+        }
+      },
+      "4.0": {
+        "mean_recall@5": 0.8111,
+        "mean_mrr@5": 0.6611,
+        "questions": {
+          "R01": {
+            "recall@5": 0.5,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R02": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R03": {
+            "recall@5": 0.5,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R04": {
+            "recall@5": 0.6666666666666666,
+            "mrr@5": 0.25,
+            "first_rank": 4
+          },
+          "R05": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R06": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R07": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R08": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R09": {
+            "recall@5": 0.5,
+            "mrr@5": 0.3333333333333333,
+            "first_rank": 3
+          },
+          "R10": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 6
+          },
+          "R11": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R12": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R13": {
+            "recall@5": 1.0,
+            "mrr@5": 0.3333333333333333,
+            "first_rank": 3
+          },
+          "R14": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R15": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          }
+        }
+      },
+      "7.0": {
+        "mean_recall@5": 0.7444,
+        "mean_mrr@5": 0.6611,
+        "questions": {
+          "R01": {
+            "recall@5": 0.5,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R02": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R03": {
+            "recall@5": 0.5,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R04": {
+            "recall@5": 0.6666666666666666,
+            "mrr@5": 0.25,
+            "first_rank": 4
+          },
+          "R05": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R06": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R07": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R08": {
+            "recall@5": 0.5,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R09": {
+            "recall@5": 0.5,
+            "mrr@5": 0.3333333333333333,
+            "first_rank": 3
+          },
+          "R10": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 6
+          },
+          "R11": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R12": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R13": {
+            "recall@5": 0.5,
+            "mrr@5": 0.3333333333333333,
+            "first_rank": 3
+          },
+          "R14": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R15": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          }
+        }
+      },
+      "9.0": {
+        "mean_recall@5": 0.7444,
+        "mean_mrr@5": 0.6556,
+        "questions": {
+          "R01": {
+            "recall@5": 0.5,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R02": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R03": {
+            "recall@5": 0.5,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R04": {
+            "recall@5": 0.6666666666666666,
+            "mrr@5": 0.25,
+            "first_rank": 4
+          },
+          "R05": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R06": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R07": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R08": {
+            "recall@5": 0.5,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R09": {
+            "recall@5": 0.5,
+            "mrr@5": 0.3333333333333333,
+            "first_rank": 3
+          },
+          "R10": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 6
+          },
+          "R11": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R12": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R13": {
+            "recall@5": 0.5,
+            "mrr@5": 0.25,
+            "first_rank": 4
+          },
+          "R14": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R15": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          }
+        }
+      },
+      "15.0": {
+        "mean_recall@5": 0.7111,
+        "mean_mrr@5": 0.6,
+        "questions": {
+          "R01": {
+            "recall@5": 0.5,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R02": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R03": {
+            "recall@5": 0.5,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R04": {
+            "recall@5": 0.6666666666666666,
+            "mrr@5": 0.25,
+            "first_rank": 4
+          },
+          "R05": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R06": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R07": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R08": {
+            "recall@5": 0.5,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R09": {
+            "recall@5": 0.5,
+            "mrr@5": 0.25,
+            "first_rank": 4
+          },
+          "R10": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 6
+          },
+          "R11": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R12": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "R13": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 7
+          },
+          "R14": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "R15": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          }
+        }
+      }
+    },
+    "public": {
+      "keyword only": {
+        "mean_recall@5": 0.7,
+        "mean_mrr@5": 0.4783,
+        "questions": {
+          "Q01": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "Q02": {
+            "recall@5": 1.0,
+            "mrr@5": 0.2,
+            "first_rank": 5
+          },
+          "Q03": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "Q04": {
+            "recall@5": 1.0,
+            "mrr@5": 0.25,
+            "first_rank": 4
+          },
+          "Q05": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "Q06": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 10
+          },
+          "Q07": {
+            "recall@5": 1.0,
+            "mrr@5": 0.3333333333333333,
+            "first_rank": 3
+          },
+          "Q08": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": null
+          },
+          "Q09": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "Q10": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 13
+          }
+        }
+      },
+      "meaning only": {
+        "mean_recall@5": 0.4,
+        "mean_mrr@5": 0.2333,
+        "questions": {
+          "Q01": {
+            "recall@5": 1.0,
+            "mrr@5": 0.3333333333333333,
+            "first_rank": 3
+          },
+          "Q02": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 6
+          },
+          "Q03": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": null
+          },
+          "Q04": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 14
+          },
+          "Q05": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "Q06": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": null
+          },
+          "Q07": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "Q08": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": null
+          },
+          "Q09": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "Q10": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 16
+          }
+        }
+      },
+      "1.0": {
+        "mean_recall@5": 0.4,
+        "mean_mrr@5": 0.35,
+        "questions": {
+          "Q01": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "Q02": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 6
+          },
+          "Q03": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 15
+          },
+          "Q04": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 7
+          },
+          "Q05": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "Q06": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 15
+          },
+          "Q07": {
+            "recall@5": 1.0,
+            "mrr@5": 0.5,
+            "first_rank": 2
+          },
+          "Q08": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": null
+          },
+          "Q09": {
+            "recall@5": 1.0,
+            "mrr@5": 1.0,
+            "first_rank": 1
+          },
+          "Q10": {
+            "recall@5": 0.0,
+            "mrr@5": 0.0,
+            "first_rank": 9
+          }
+        }
+      }
+    }
+  }
+]
