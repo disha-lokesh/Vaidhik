@@ -252,7 +252,8 @@ the quality gate; Hindi page 2 (19.1% malformed words) and both scans go to OCR.
 
 ### Task 1: entities
 
-Pending the hand-checked label sheet.
+On the 9 required pages (79 checked entities): precision 0.863, recall 0.797, F1 0.829.
+Dates and amounts score 1.00. Organisations are weak (F1 0.49): Malabar Trading was tagged as a person.
 
 ### Task 2: search (MacBook Air, Apple Silicon, CPU only, 20 Dec 2026)
 
@@ -293,6 +294,12 @@ queries is not a reliable difference between methods.
 **Decision.** Hybrid stays the candidate generator for Task 3, because its top-20 pool
 still contains a known positive for 9 of 10 queries. Ordering inside that pool is the
 reranker's job. RRF keeps equal weights; nothing was tuned on the public queries.
+
+### Extra experiment: keyword weight in Hybrid
+
+`python scripts/eval_hybrid_weights.py 4 7 9 15` compares keyword weights on the 15 training questions only.
+I predicted 9. Equal weights had the best MRR@5 (0.700, against 0.656 for 9), while weight 4 had the best
+Recall@5 (0.811, against 0.778). MRR@5 was the rule set before the run, so equal weights stay.
 
 ### Tasks 2 (graph) to 5
 
