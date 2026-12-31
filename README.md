@@ -6,7 +6,7 @@ meeting transcript into minutes. Every result opens its source.
 
 ## What you need
 
-- Python 3.13 (used here on a MacBook Air, Apple Silicon), 8 GB RAM, about 3 GB of free disk space.
+- Python 3.13 (used on laptop CPU), 8 GB RAM, about 3 GB of free disk space.
 - Tesseract: `brew install tesseract tesseract-lang` (Linux: `apt install tesseract-ocr tesseract-ocr-hin`).
 - The student pack beside this folder (`../Applied_AI_Student_Pack`), or
   `export VAIDHAI_PACK=/path/to/Applied_AI_Student_Pack`.
